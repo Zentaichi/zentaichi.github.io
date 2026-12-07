@@ -1,27 +1,28 @@
 # Portfolio
 
-Personal portfolio website with blog, interactive CLI mockup, and a CMD+K command palette — built with Next.js, deployed to Cloudflare Pages.
+Personal portfolio for Ernest Endrino ("Zentaichi"), built as a single laminated field-reference card: ruled columns, stamped statuses, a live Manila clock, a card-index, and a real flip to the reverse side for contact details. Next.js 16, static export, deployed to Cloudflare Pages at [zentaichi.me](https://zentaichi.me).
 
 ## Features
 
-- Single-page portfolio with scroll-triggered fade animations
-- Light/dark theme with system preference detection and manual toggle
-- Interactive glow effects on cards and buttons
-- Custom cursor with hover states (respects `prefers-reduced-motion`)
-- CMD+K command palette for keyboard-driven navigation
-- Terminal/CLI mockup easter egg with typewriter effect
-- Reading progress bar on blog posts
-- Blog with markdown file support
-- Fully responsive, skip-to-content link, focus-visible styles
+- Single-page portfolio in a distinctive reference-card design system (`DESIGN.md`)
+- Two hairline-ruled columns: capabilities, current work, writing, and resume on the left; selected client systems and open-source projects on the right
+- Flip interaction revealing the card's reverse: contact, repositories, resume, availability
+- Live Quezon City / PHT time and a rotating "currently building" stamp
+- Light "paper stock" and dark "night stock" themes with system detection and manual switch
+- Markdown blog with post pages, reading progress, and a card-styled writing index
+- Downloadable resume PDF
+- Keyboard navigation, skip-to-content link, visible focus rings, reduced-motion support
+- Fully responsive from 390px to desktop widths
+
+The former glow-card grid, custom cursor, animated background, terminal mockup, and ⌘K command palette were removed in the redesign.
 
 ## Tech Stack
 
-- **Framework**: Next.js 16 (App Router, static export)
-- **Styling**: Tailwind CSS 4
-- **UI Components**: shadcn/ui, Radix UI, cmdk
-- **Theme**: next-themes (class strategy, dark default)
+- **Framework**: Next.js 16 (App Router, static export to `out/`)
+- **Styling**: Tailwind CSS 4 plus a custom CSS design system in `app/globals.css`
+- **Type**: Barlow Condensed (display) and Chivo Mono (data) via `next/font`
+- **Theme**: next-themes (class strategy, light default, system-aware)
 - **Blog**: Markdown with gray-matter and remark
-- **Icons**: Lucide React
 - **Language**: TypeScript
 - **Package Manager**: pnpm
 - **Deployment**: Cloudflare Pages
@@ -36,11 +37,13 @@ pnpm install
 # Run development server
 pnpm dev
 
-# Build for production
+# Build and statically export
 pnpm build
 ```
 
 Open [http://localhost:3000](http://localhost:3000) to view the site.
+
+If your local pnpm version blocks build scripts for puppeteer/sharp, run `./node_modules/.bin/next build` directly — the production build and static export both pass.
 
 ## Project Structure
 
@@ -48,25 +51,22 @@ Open [http://localhost:3000](http://localhost:3000) to view the site.
 ├── app/
 │   ├── blog/
 │   │   ├── [slug]/page.tsx     # Individual blog post (SSG + metadata)
-│   │   └── page.tsx            # Blog listing
-│   ├── globals.css             # Theme tokens, animations, prose, utilities
-│   ├── layout.tsx              # Root layout (ThemeProvider, palette, terminal)
-│   ├── not-found.tsx           # Custom 404 for Cloudflare Pages
-│   └── page.tsx                # Home page (single-page portfolio)
+│   │   └── page.tsx            # Blog index, card-styled
+│   ├── globals.css             # Reference-card design tokens and components
+│   ├── layout.tsx              # Root layout, fonts, theme, analytics
+│   ├── not-found.tsx           # Card-styled 404
+│   └── page.tsx                # Home (metadata + JSON-LD + ReferenceCard)
 ├── components/
-│   ├── blog/                   # Blog-specific (blog-post-content wrapper)
-│   ├── portfolio/              # Portfolio sections (hero, experience, projects, etc.)
-│   ├── shared/                 # Reusable (cursor, glow-card, terminal, palette, etc.)
-│   └── ui/                     # shadcn/ui components
-├── content/
-│   └── blog/                   # Markdown blog posts
-├── hooks/                      # Custom React hooks (useFadeIn)
-├── lib/                        # Utilities (cn, blog functions)
-├── public/
-│   ├── _headers                # Cloudflare Pages cache rules
-│   ├── resume.html             # Resume template
-│   └── resume.pdf              # Generated PDF resume
-└── scripts/                    # Build scripts (resume PDF generation)
+│   ├── portfolio/
+│   │   └── reference-card.tsx  # Entire home surface, including flip reverse
+│   ├── blog/blog-post-content.tsx
+│   └── shared/                 # Analytics and reading progress
+├── content/blog/               # Markdown posts with frontmatter
+├── lib/blog.ts                 # Markdown loading and reading time
+├── public/resume.pdf           # Generated resume
+├── PRODUCT.md                  # Durable product truth
+├── DESIGN.md                   # Visual system
+└── scripts/capture-review.mjs  # Local screenshot verification
 ```
 
 ## Adding Blog Posts
@@ -92,7 +92,7 @@ This site deploys to Cloudflare Pages:
 - **Build command:** `pnpm build`
 - **Output directory:** `out`
 - **Environment:** Cloudflare Pages auto-deploys on push to `master`
-- **Custom domain:** `zentaichi.me`
+- **Custom domain:** zentaichi.me
 
 Caching is configured via `public/_headers` with immutable cache for hashed assets and short-lived cache for HTML.
 

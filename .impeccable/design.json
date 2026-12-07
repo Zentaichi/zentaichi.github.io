@@ -1,0 +1,924 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T03:42:13.997Z",
+  "title": "Design System: Zentaichi Widget Home Screen",
+  "extensions": {
+    "colorMeta": {
+      "amber": {
+        "role": "primary",
+        "displayName": "Dock Amber",
+        "canonical": "#ff9f0a",
+        "tonalRamp": [
+          "oklch(15% 0.0257 67.2)",
+          "oklch(27% 0.0727 67.2)",
+          "oklch(39% 0.124 67.2)",
+          "oklch(51% 0.1711 67.2)",
+          "oklch(63% 0.1582 67.2)",
+          "oklch(75% 0.1069 67.2)",
+          "oklch(86% 0.0599 67.2)",
+          "oklch(95% 0.0257 67.2)"
+        ]
+      },
+      "amber-ink": {
+        "role": "primary",
+        "displayName": "Amber Ink",
+        "canonical": "#241500",
+        "tonalRamp": [
+          "oklch(15% 0.0067 75.5)",
+          "oklch(27% 0.0188 75.5)",
+          "oklch(39% 0.0322 75.5)",
+          "oklch(51% 0.0443 75.5)",
+          "oklch(63% 0.041 75.5)",
+          "oklch(75% 0.0277 75.5)",
+          "oklch(86% 0.0155 75.5)",
+          "oklch(95% 0.0067 75.5)"
+        ]
+      },
+      "amber-text": {
+        "role": "primary",
+        "displayName": "Amber Text",
+        "canonical": "#9a5b00",
+        "tonalRamp": [
+          "oklch(15% 0.0179 65.1)",
+          "oklch(27% 0.0506 65.1)",
+          "oklch(39% 0.0863 65.1)",
+          "oklch(51% 0.119 65.1)",
+          "oklch(63% 0.1101 65.1)",
+          "oklch(75% 0.0744 65.1)",
+          "oklch(86% 0.0417 65.1)",
+          "oklch(95% 0.0179 65.1)"
+        ]
+      },
+      "amber-soft": {
+        "role": "primary",
+        "displayName": "Amber Wash",
+        "canonical": "#fff1d9",
+        "tonalRamp": [
+          "oklch(15% 0.0052 81.3)",
+          "oklch(27% 0.0149 81.3)",
+          "oklch(39% 0.0253 81.3)",
+          "oklch(51% 0.0349 81.3)",
+          "oklch(63% 0.0323 81.3)",
+          "oklch(75% 0.0218 81.3)",
+          "oklch(86% 0.0122 81.3)",
+          "oklch(95% 0.0052 81.3)"
+        ]
+      },
+      "green": {
+        "role": "secondary",
+        "displayName": "Live Green",
+        "canonical": "#1e9e4a",
+        "tonalRamp": [
+          "oklch(15% 0.0243 149.3)",
+          "oklch(27% 0.0689 149.3)",
+          "oklch(39% 0.1175 149.3)",
+          "oklch(51% 0.162 149.3)",
+          "oklch(63% 0.1499 149.3)",
+          "oklch(75% 0.1013 149.3)",
+          "oklch(86% 0.0567 149.3)",
+          "oklch(95% 0.0243 149.3)"
+        ]
+      },
+      "green-text": {
+        "role": "secondary",
+        "displayName": "Live Green Text",
+        "canonical": "#157a38",
+        "tonalRamp": [
+          "oklch(15% 0.0201 149.4)",
+          "oklch(27% 0.0569 149.4)",
+          "oklch(39% 0.097 149.4)",
+          "oklch(51% 0.1338 149.4)",
+          "oklch(63% 0.1238 149.4)",
+          "oklch(75% 0.0836 149.4)",
+          "oklch(86% 0.0468 149.4)",
+          "oklch(95% 0.0201 149.4)"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Wallpaper Ground",
+        "canonical": "#e9edf1",
+        "tonalRamp": [
+          "oklch(15% 0.001 247.9)",
+          "oklch(27% 0.0029 247.9)",
+          "oklch(39% 0.005 247.9)",
+          "oklch(51% 0.0069 247.9)",
+          "oklch(63% 0.0064 247.9)",
+          "oklch(75% 0.0043 247.9)",
+          "oklch(86% 0.0024 247.9)",
+          "oklch(95% 0.001 247.9)"
+        ]
+      },
+      "widget": {
+        "role": "neutral",
+        "displayName": "Widget White",
+        "canonical": "#fdfdfc",
+        "tonalRamp": [
+          "oklch(15% 0.0002 106.4)",
+          "oklch(27% 0.0006 106.4)",
+          "oklch(39% 0.001 106.4)",
+          "oklch(51% 0.0013 106.4)",
+          "oklch(63% 0.0012 106.4)",
+          "oklch(75% 0.0008 106.4)",
+          "oklch(86% 0.0005 106.4)",
+          "oklch(95% 0.0002 106.4)"
+        ]
+      },
+      "widget-2": {
+        "role": "neutral",
+        "displayName": "Inset Grey",
+        "canonical": "#f3f4f6",
+        "tonalRamp": [
+          "oklch(15% 0.0004 264.5)",
+          "oklch(27% 0.0012 264.5)",
+          "oklch(39% 0.0021 264.5)",
+          "oklch(51% 0.0029 264.5)",
+          "oklch(63% 0.0027 264.5)",
+          "oklch(75% 0.0018 264.5)",
+          "oklch(86% 0.001 264.5)",
+          "oklch(95% 0.0004 264.5)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#17181b",
+        "tonalRamp": [
+          "oklch(15% 0.0009 271.1)",
+          "oklch(27% 0.0026 271.1)",
+          "oklch(39% 0.0044 271.1)",
+          "oklch(51% 0.0061 271.1)",
+          "oklch(63% 0.0056 271.1)",
+          "oklch(75% 0.0038 271.1)",
+          "oklch(86% 0.0021 271.1)",
+          "oklch(95% 0.0009 271.1)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink Two",
+        "canonical": "#565a62",
+        "tonalRamp": [
+          "oklch(15% 0.0021 264.4)",
+          "oklch(27% 0.0059 264.4)",
+          "oklch(39% 0.0101 264.4)",
+          "oklch(51% 0.0139 264.4)",
+          "oklch(63% 0.0128 264.4)",
+          "oklch(75% 0.0087 264.4)",
+          "oklch(86% 0.0049 264.4)",
+          "oklch(95% 0.0021 264.4)"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink Three",
+        "canonical": "#6e727a",
+        "tonalRamp": [
+          "oklch(15% 0.002 264.5)",
+          "oklch(27% 0.0057 264.5)",
+          "oklch(39% 0.0096 264.5)",
+          "oklch(51% 0.0133 264.5)",
+          "oklch(63% 0.0123 264.5)",
+          "oklch(75% 0.0083 264.5)",
+          "oklch(86% 0.0047 264.5)",
+          "oklch(95% 0.002 264.5)"
+        ]
+      },
+      "hair": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgba(23, 24, 27, 0.09)",
+        "tonalRamp": [
+          "oklch(15% 0.0009 271.1)",
+          "oklch(27% 0.0026 271.1)",
+          "oklch(39% 0.0044 271.1)",
+          "oklch(51% 0.0061 271.1)",
+          "oklch(63% 0.0056 271.1)",
+          "oklch(75% 0.0038 271.1)",
+          "oklch(86% 0.0021 271.1)",
+          "oklch(95% 0.0009 271.1)"
+        ]
+      },
+      "hair-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "canonical": "rgba(23, 24, 27, 0.16)",
+        "tonalRamp": [
+          "oklch(15% 0.0009 271.1)",
+          "oklch(27% 0.0026 271.1)",
+          "oklch(39% 0.0044 271.1)",
+          "oklch(51% 0.0061 271.1)",
+          "oklch(63% 0.0056 271.1)",
+          "oklch(75% 0.0038 271.1)",
+          "oklch(86% 0.0021 271.1)",
+          "oklch(95% 0.0009 271.1)"
+        ]
+      },
+      "inverse": {
+        "role": "neutral",
+        "displayName": "Ink Widget",
+        "canonical": "#17181b",
+        "tonalRamp": [
+          "oklch(15% 0.0009 271.1)",
+          "oklch(27% 0.0026 271.1)",
+          "oklch(39% 0.0044 271.1)",
+          "oklch(51% 0.0061 271.1)",
+          "oklch(63% 0.0056 271.1)",
+          "oklch(75% 0.0038 271.1)",
+          "oklch(86% 0.0021 271.1)",
+          "oklch(95% 0.0009 271.1)"
+        ]
+      },
+      "inverse-ink": {
+        "role": "neutral",
+        "displayName": "Ink Widget Text",
+        "canonical": "#f6f6f4",
+        "tonalRamp": [
+          "oklch(15% 0.0004 106.4)",
+          "oklch(27% 0.0011 106.4)",
+          "oklch(39% 0.0019 106.4)",
+          "oklch(51% 0.0026 106.4)",
+          "oklch(63% 0.0024 106.4)",
+          "oklch(75% 0.0017 106.4)",
+          "oklch(86% 0.0009 106.4)",
+          "oklch(95% 0.0004 106.4)"
+        ]
+      },
+      "inverse-ink-2": {
+        "role": "neutral",
+        "displayName": "Ink Widget Caption",
+        "canonical": "#b9bcc2",
+        "tonalRamp": [
+          "oklch(15% 0.0014 264.5)",
+          "oklch(27% 0.0039 264.5)",
+          "oklch(39% 0.0066 264.5)",
+          "oklch(51% 0.0091 264.5)",
+          "oklch(63% 0.0084 264.5)",
+          "oklch(75% 0.0057 264.5)",
+          "oklch(86% 0.0032 264.5)",
+          "oklch(95% 0.0014 264.5)"
+        ]
+      },
+      "dock-glass": {
+        "role": "neutral",
+        "displayName": "Dock Glass",
+        "canonical": "rgba(253, 253, 252, 0.78)",
+        "tonalRamp": [
+          "oklch(15% 0.0002 106.4)",
+          "oklch(27% 0.0006 106.4)",
+          "oklch(39% 0.001 106.4)",
+          "oklch(51% 0.0013 106.4)",
+          "oklch(63% 0.0012 106.4)",
+          "oklch(75% 0.0008 106.4)",
+          "oklch(86% 0.0005 106.4)",
+          "oklch(95% 0.0002 106.4)"
+        ]
+      },
+      "wallpaper-slate": {
+        "role": "neutral",
+        "displayName": "Wallpaper Slate",
+        "canonical": "#c3d3e4",
+        "tonalRamp": [
+          "oklch(15% 0.0044 249.8)",
+          "oklch(27% 0.0125 249.8)",
+          "oklch(39% 0.0213 249.8)",
+          "oklch(51% 0.0293 249.8)",
+          "oklch(63% 0.0271 249.8)",
+          "oklch(75% 0.0183 249.8)",
+          "oklch(86% 0.0103 249.8)",
+          "oklch(95% 0.0044 249.8)"
+        ]
+      },
+      "wallpaper-sand": {
+        "role": "neutral",
+        "displayName": "Wallpaper Sand",
+        "canonical": "#e6d2b4",
+        "tonalRamp": [
+          "oklch(15% 0.0069 78)",
+          "oklch(27% 0.0195 78)",
+          "oklch(39% 0.0332 78)",
+          "oklch(51% 0.0458 78)",
+          "oklch(63% 0.0423 78)",
+          "oklch(75% 0.0286 78)",
+          "oklch(86% 0.016 78)",
+          "oklch(95% 0.0069 78)"
+        ]
+      },
+      "wallpaper-mist": {
+        "role": "neutral",
+        "displayName": "Wallpaper Mist",
+        "canonical": "#cbd9e6",
+        "tonalRamp": [
+          "oklch(15% 0.0035 246.1)",
+          "oklch(27% 0.01 246.1)",
+          "oklch(39% 0.017 246.1)",
+          "oklch(51% 0.0235 246.1)",
+          "oklch(63% 0.0217 246.1)",
+          "oklch(75% 0.0147 246.1)",
+          "oklch(86% 0.0082 246.1)",
+          "oklch(95% 0.0035 246.1)"
+        ]
+      },
+      "amber-dark": {
+        "role": "primary",
+        "displayName": "Dock Amber (dark)",
+        "canonical": "#ffaa2b",
+        "tonalRamp": [
+          "oklch(15% 0.0243 70.8)",
+          "oklch(27% 0.0688 70.8)",
+          "oklch(39% 0.1173 70.8)",
+          "oklch(51% 0.1618 70.8)",
+          "oklch(63% 0.1496 70.8)",
+          "oklch(75% 0.1011 70.8)",
+          "oklch(86% 0.0566 70.8)",
+          "oklch(95% 0.0243 70.8)"
+        ]
+      },
+      "amber-text-dark": {
+        "role": "primary",
+        "displayName": "Amber Text (dark)",
+        "canonical": "#ffbf5c",
+        "tonalRamp": [
+          "oklch(15% 0.0204 75.9)",
+          "oklch(27% 0.0579 75.9)",
+          "oklch(39% 0.0988 75.9)",
+          "oklch(51% 0.1363 75.9)",
+          "oklch(63% 0.1261 75.9)",
+          "oklch(75% 0.0852 75.9)",
+          "oklch(86% 0.0477 75.9)",
+          "oklch(95% 0.0204 75.9)"
+        ]
+      },
+      "amber-soft-dark": {
+        "role": "primary",
+        "displayName": "Amber Wash (dark)",
+        "canonical": "#3a2a10",
+        "tonalRamp": [
+          "oklch(15% 0.0069 77.5)",
+          "oklch(27% 0.0197 77.5)",
+          "oklch(39% 0.0335 77.5)",
+          "oklch(51% 0.0462 77.5)",
+          "oklch(63% 0.0428 77.5)",
+          "oklch(75% 0.0289 77.5)",
+          "oklch(86% 0.0162 77.5)",
+          "oklch(95% 0.0069 77.5)"
+        ]
+      },
+      "green-dark": {
+        "role": "secondary",
+        "displayName": "Live Green (dark)",
+        "canonical": "#34c464",
+        "tonalRamp": [
+          "oklch(15% 0.0272 149.8)",
+          "oklch(27% 0.077 149.8)",
+          "oklch(39% 0.1313 149.8)",
+          "oklch(51% 0.1811 149.8)",
+          "oklch(63% 0.1676 149.8)",
+          "oklch(75% 0.1132 149.8)",
+          "oklch(86% 0.0634 149.8)",
+          "oklch(95% 0.0272 149.8)"
+        ]
+      },
+      "green-text-dark": {
+        "role": "secondary",
+        "displayName": "Live Green Text (dark)",
+        "canonical": "#5fd388",
+        "tonalRamp": [
+          "oklch(15% 0.0226 152.9)",
+          "oklch(27% 0.0641 152.9)",
+          "oklch(39% 0.1094 152.9)",
+          "oklch(51% 0.1509 152.9)",
+          "oklch(63% 0.1396 152.9)",
+          "oklch(75% 0.0943 152.9)",
+          "oklch(86% 0.0528 152.9)",
+          "oklch(95% 0.0226 152.9)"
+        ]
+      },
+      "ground-dark": {
+        "role": "neutral",
+        "displayName": "Wallpaper Ground (dark)",
+        "canonical": "#121418",
+        "tonalRamp": [
+          "oklch(15% 0.0013 264.3)",
+          "oklch(27% 0.0037 264.3)",
+          "oklch(39% 0.0063 264.3)",
+          "oklch(51% 0.0087 264.3)",
+          "oklch(63% 0.0081 264.3)",
+          "oklch(75% 0.0054 264.3)",
+          "oklch(86% 0.003 264.3)",
+          "oklch(95% 0.0013 264.3)"
+        ]
+      },
+      "widget-dark": {
+        "role": "neutral",
+        "displayName": "Widget White (dark)",
+        "canonical": "#1e2024",
+        "tonalRamp": [
+          "oklch(15% 0.0012 264.4)",
+          "oklch(27% 0.0035 264.4)",
+          "oklch(39% 0.0059 264.4)",
+          "oklch(51% 0.0082 264.4)",
+          "oklch(63% 0.0076 264.4)",
+          "oklch(75% 0.0051 264.4)",
+          "oklch(86% 0.0029 264.4)",
+          "oklch(95% 0.0012 264.4)"
+        ]
+      },
+      "widget-2-dark": {
+        "role": "neutral",
+        "displayName": "Inset Grey (dark)",
+        "canonical": "#26292e",
+        "tonalRamp": [
+          "oklch(15% 0.0015 260.7)",
+          "oklch(27% 0.0043 260.7)",
+          "oklch(39% 0.0074 260.7)",
+          "oklch(51% 0.0102 260.7)",
+          "oklch(63% 0.0094 260.7)",
+          "oklch(75% 0.0064 260.7)",
+          "oklch(86% 0.0036 260.7)",
+          "oklch(95% 0.0015 260.7)"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Ink (dark)",
+        "canonical": "#f2f2f0",
+        "tonalRamp": [
+          "oklch(15% 0.0004 106.4)",
+          "oklch(27% 0.0011 106.4)",
+          "oklch(39% 0.0019 106.4)",
+          "oklch(51% 0.0027 106.4)",
+          "oklch(63% 0.0025 106.4)",
+          "oklch(75% 0.0017 106.4)",
+          "oklch(86% 0.0009 106.4)",
+          "oklch(95% 0.0004 106.4)"
+        ]
+      },
+      "ink-2-dark": {
+        "role": "neutral",
+        "displayName": "Ink Two (dark)",
+        "canonical": "#a9adb5",
+        "tonalRamp": [
+          "oklch(15% 0.0018 264.5)",
+          "oklch(27% 0.0052 264.5)",
+          "oklch(39% 0.0089 264.5)",
+          "oklch(51% 0.0123 264.5)",
+          "oklch(63% 0.0114 264.5)",
+          "oklch(75% 0.0077 264.5)",
+          "oklch(86% 0.0043 264.5)",
+          "oklch(95% 0.0018 264.5)"
+        ]
+      },
+      "ink-3-dark": {
+        "role": "neutral",
+        "displayName": "Ink Three (dark)",
+        "canonical": "#8f939b",
+        "tonalRamp": [
+          "oklch(15% 0.0019 264.5)",
+          "oklch(27% 0.0054 264.5)",
+          "oklch(39% 0.0092 264.5)",
+          "oklch(51% 0.0127 264.5)",
+          "oklch(63% 0.0117 264.5)",
+          "oklch(75% 0.0079 264.5)",
+          "oklch(86% 0.0044 264.5)",
+          "oklch(95% 0.0019 264.5)"
+        ]
+      },
+      "hair-dark": {
+        "role": "neutral",
+        "displayName": "Hairline (dark)",
+        "canonical": "rgba(255, 255, 255, 0.08)",
+        "tonalRamp": [
+          "oklch(15% 0 89.9)",
+          "oklch(27% 0 89.9)",
+          "oklch(39% 0 89.9)",
+          "oklch(51% 0 89.9)",
+          "oklch(63% 0 89.9)",
+          "oklch(75% 0 89.9)",
+          "oklch(86% 0 89.9)",
+          "oklch(95% 0 89.9)"
+        ]
+      },
+      "hair-strong-dark": {
+        "role": "neutral",
+        "displayName": "Hairline Strong (dark)",
+        "canonical": "rgba(255, 255, 255, 0.15)",
+        "tonalRamp": [
+          "oklch(15% 0 89.9)",
+          "oklch(27% 0 89.9)",
+          "oklch(39% 0 89.9)",
+          "oklch(51% 0 89.9)",
+          "oklch(63% 0 89.9)",
+          "oklch(75% 0 89.9)",
+          "oklch(86% 0 89.9)",
+          "oklch(95% 0 89.9)"
+        ]
+      },
+      "inverse-dark": {
+        "role": "neutral",
+        "displayName": "Ink Widget (dark)",
+        "canonical": "#f2f2f0",
+        "tonalRamp": [
+          "oklch(15% 0.0004 106.4)",
+          "oklch(27% 0.0011 106.4)",
+          "oklch(39% 0.0019 106.4)",
+          "oklch(51% 0.0027 106.4)",
+          "oklch(63% 0.0025 106.4)",
+          "oklch(75% 0.0017 106.4)",
+          "oklch(86% 0.0009 106.4)",
+          "oklch(95% 0.0004 106.4)"
+        ]
+      },
+      "inverse-ink-dark": {
+        "role": "neutral",
+        "displayName": "Ink Widget Text (dark)",
+        "canonical": "#17181b",
+        "tonalRamp": [
+          "oklch(15% 0.0009 271.1)",
+          "oklch(27% 0.0026 271.1)",
+          "oklch(39% 0.0044 271.1)",
+          "oklch(51% 0.0061 271.1)",
+          "oklch(63% 0.0056 271.1)",
+          "oklch(75% 0.0038 271.1)",
+          "oklch(86% 0.0021 271.1)",
+          "oklch(95% 0.0009 271.1)"
+        ]
+      },
+      "inverse-ink-2-dark": {
+        "role": "neutral",
+        "displayName": "Ink Widget Caption (dark)",
+        "canonical": "#565a62",
+        "tonalRamp": [
+          "oklch(15% 0.0021 264.4)",
+          "oklch(27% 0.0059 264.4)",
+          "oklch(39% 0.0101 264.4)",
+          "oklch(51% 0.0139 264.4)",
+          "oklch(63% 0.0128 264.4)",
+          "oklch(75% 0.0087 264.4)",
+          "oklch(86% 0.0049 264.4)",
+          "oklch(95% 0.0021 264.4)"
+        ]
+      },
+      "dock-glass-dark": {
+        "role": "neutral",
+        "displayName": "Dock Glass (dark)",
+        "canonical": "rgba(30, 32, 36, 0.8)",
+        "tonalRamp": [
+          "oklch(15% 0.0012 264.4)",
+          "oklch(27% 0.0035 264.4)",
+          "oklch(39% 0.0059 264.4)",
+          "oklch(51% 0.0082 264.4)",
+          "oklch(63% 0.0076 264.4)",
+          "oklch(75% 0.0051 264.4)",
+          "oklch(86% 0.0029 264.4)",
+          "oklch(95% 0.0012 264.4)"
+        ]
+      },
+      "wallpaper-slate-dark": {
+        "role": "neutral",
+        "displayName": "Wallpaper Slate (dark)",
+        "canonical": "#1f2d3d",
+        "tonalRamp": [
+          "oklch(15% 0.0053 252.3)",
+          "oklch(27% 0.0149 252.3)",
+          "oklch(39% 0.0254 252.3)",
+          "oklch(51% 0.035 252.3)",
+          "oklch(63% 0.0324 252.3)",
+          "oklch(75% 0.0219 252.3)",
+          "oklch(86% 0.0123 252.3)",
+          "oklch(95% 0.0053 252.3)"
+        ]
+      },
+      "wallpaper-sand-dark": {
+        "role": "neutral",
+        "displayName": "Wallpaper Sand (dark)",
+        "canonical": "#2e2519",
+        "tonalRamp": [
+          "oklch(15% 0.0037 74.4)",
+          "oklch(27% 0.0106 74.4)",
+          "oklch(39% 0.018 74.4)",
+          "oklch(51% 0.0248 74.4)",
+          "oklch(63% 0.023 74.4)",
+          "oklch(75% 0.0155 74.4)",
+          "oklch(86% 0.0087 74.4)",
+          "oklch(95% 0.0037 74.4)"
+        ]
+      },
+      "wallpaper-mist-dark": {
+        "role": "neutral",
+        "displayName": "Wallpaper Mist (dark)",
+        "canonical": "#1d2735",
+        "tonalRamp": [
+          "oklch(15% 0.0045 256.9)",
+          "oklch(27% 0.0127 256.9)",
+          "oklch(39% 0.0216 256.9)",
+          "oklch(51% 0.0298 256.9)",
+          "oklch(63% 0.0276 256.9)",
+          "oklch(75% 0.0186 256.9)",
+          "oklch(86% 0.0104 256.9)",
+          "oklch(95% 0.0045 256.9)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name in the hero widget only; 2.75rem under 760px."
+      },
+      "headline-page": {
+        "displayName": "Headline Page",
+        "purpose": "Title of a standalone page (Writing, 404)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles below the home grid."
+      },
+      "headline-sub": {
+        "displayName": "Headline Sub",
+        "purpose": "Sub-sections such as Client systems."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "The one number in a small widget and the PHT clock; 34px under 760px."
+      },
+      "title-lg": {
+        "displayName": "Title Large",
+        "purpose": "Smart Stack and project titles; flagship 36px."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Main line inside small and medium widgets; 18px under 760px."
+      },
+      "body-lg": {
+        "displayName": "Body Large",
+        "purpose": "Hero summary (44ch) and page ledes (62ch)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default reading text, 62–70ch max."
+      },
+      "prose": {
+        "displayName": "Prose",
+        "purpose": "Blog post body, 68ch max."
+      },
+      "widget-heading": {
+        "displayName": "Widget Heading",
+        "purpose": "Plain heading naming a widget's contents, Ink Two."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Supporting line under a widget figure or title, Ink Two."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Status labels and tags."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Primary button text; 16px under 760px."
+      }
+    },
+    "shadows": [
+      {
+        "name": "rest",
+        "value": "0 1px 2px rgba(25, 35, 55, 0.06), 0 12px 32px -10px rgba(25, 35, 55, 0.18)",
+        "purpose": "Every widget, the stack's peeking layers, the theme button (light)."
+      },
+      {
+        "name": "rest-dark",
+        "value": "0 1px 2px rgba(0, 0, 0, 0.35), 0 14px 34px -12px rgba(0, 0, 0, 0.55)",
+        "purpose": "Rest shadow in dark mode."
+      },
+      {
+        "name": "lift",
+        "value": "0 2px 4px rgba(25, 35, 55, 0.07), 0 22px 44px -14px rgba(25, 35, 55, 0.26)",
+        "purpose": "Hover on link widgets and the primary button; the dock at all times (light)."
+      },
+      {
+        "name": "lift-dark",
+        "value": "0 2px 4px rgba(0, 0, 0, 0.4), 0 24px 46px -14px rgba(0, 0, 0, 0.65)",
+        "purpose": "Lift shadow in dark mode."
+      },
+      {
+        "name": "dock-glass",
+        "value": "backdrop-filter: blur(18px) saturate(1.4)",
+        "purpose": "Dock translucency over the wallpaper."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 2.5px solid var(--amber); outline-offset: 3px",
+        "purpose": "Every focus-visible state."
+      }
+    ],
+    "motion": [
+      {
+        "name": "spring",
+        "value": "cubic-bezier(0.3, 1.25, 0.5, 1)",
+        "purpose": "Physical responses, 0.4–0.45s: press, hover lift, arrow nudge, page-dot stretch, Z mouth."
+      },
+      {
+        "name": "settle",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Arrivals and colour changes, 0.25–0.9s: grid unlock, dock rise, nav hover, eye tracking."
+      },
+      {
+        "name": "press",
+        "value": "scale(0.975) widgets / 0.95–0.96 buttons / 0.92 dock items, 0.15–0.18s",
+        "purpose": "Active state on anything tappable."
+      },
+      {
+        "name": "hover-lift",
+        "value": "translateY(-2px) + lift shadow",
+        "purpose": "Hover on link widgets (buttons lift 1px)."
+      },
+      {
+        "name": "unlock",
+        "value": "from opacity .35, scale(1.035) translateY(6px); 0.9s settle; 45ms stagger",
+        "purpose": "Home grid widgets arriving on load."
+      },
+      {
+        "name": "dock-rise",
+        "value": "from opacity 0, translateY(24px); 0.8s settle; 0.35s delay",
+        "purpose": "Dock arriving on load."
+      },
+      {
+        "name": "blink",
+        "value": "scaleY(0.1) at 95%, 5.2s loop",
+        "purpose": "Z mark eyes; off with reduced motion."
+      },
+      {
+        "name": "snooze",
+        "value": "2.8s settle loop, z drifts up and fades",
+        "purpose": "Z mark sleep mood, 11pm–6am Manila time."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "desktop",
+        "value": ">1080px",
+        "purpose": "6 columns, 164px rows; s=1x1, m=2x1, l/hero=3x2."
+      },
+      {
+        "name": "tablet",
+        "value": "1080px",
+        "purpose": "4 columns, rows grow to fit; hero and large span 4."
+      },
+      {
+        "name": "mobile",
+        "value": "760px",
+        "purpose": "2 columns, 150px min rows, 14px gap, 26px widget radius, 18px padding; nav hides, dock goes full width."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Widget",
+      "kind": "card",
+      "refersTo": "widget",
+      "description": "The unit of the system: one fact on one surface, here a small widget with a figure and caption.",
+      "html": "<a class=\"ds-widget\" href=\"#\"><p class=\"ds-widget-figure\">1–5<small> min</small></p><p class=\"ds-widget-caption\">50,000-row report exports, down from 20–30 min</p><svg class=\"ds-widget-arrow\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a>",
+      "css": ".ds-widget { font-family: Onest, system-ui, sans-serif; position: relative; display: flex; flex-direction: column; width: 164px; height: 164px; box-sizing: border-box; padding: 22px; border-radius: 30px; background: var(--widget, #fdfdfc); color: var(--ink, #17181b); text-decoration: none; box-shadow: var(--shadow, 0 1px 2px rgba(25,35,55,.06), 0 12px 32px -10px rgba(25,35,55,.18)); overflow: hidden; transition: transform .45s cubic-bezier(0.3,1.25,0.5,1), box-shadow .35s cubic-bezier(0.22,1,0.36,1); } .ds-widget:hover { transform: translateY(-2px); box-shadow: var(--shadow-lift, 0 2px 4px rgba(25,35,55,.07), 0 22px 44px -14px rgba(25,35,55,.26)); } .ds-widget:active { transform: scale(.975); transition-duration: .18s; } .ds-widget:focus-visible { outline: 2.5px solid var(--amber, #ff9f0a); outline-offset: 3px; } .ds-widget-figure { margin: 0 0 auto; font-size: 40px; font-weight: 800; line-height: 1; letter-spacing: -0.035em; font-variant-numeric: tabular-nums; } .ds-widget-figure small { font-size: 18px; font-weight: 700; letter-spacing: -0.01em; } .ds-widget-caption { margin: 6px 0 0; font-size: 13px; line-height: 1.4; color: var(--ink-2, #565a62); } .ds-widget-arrow { position: absolute; top: 20px; right: 20px; color: var(--ink-3, #6e727a); transition: transform .4s cubic-bezier(0.3,1.25,0.5,1), color .3s; } .ds-widget:hover .ds-widget-arrow { transform: translate(2px,-2px); color: var(--ink, #17181b); }"
+    },
+    {
+      "name": "Ink Widget",
+      "kind": "card",
+      "refersTo": "widget-ink",
+      "description": "The single inverted widget for the strongest status, with a live green dot.",
+      "html": "<div class=\"ds-ink-widget\"><span class=\"ds-live-dot\" aria-hidden=\"true\"></span><p class=\"ds-ink-title\">Open to work</p><p class=\"ds-ink-caption\">Remote or hybrid</p></div>",
+      "css": ".ds-ink-widget { font-family: Onest, system-ui, sans-serif; display: flex; flex-direction: column; width: 164px; height: 164px; box-sizing: border-box; padding: 22px; border-radius: 30px; background: var(--inverse, #17181b); color: var(--inverse-ink, #f6f6f4); box-shadow: var(--shadow, 0 1px 2px rgba(25,35,55,.06), 0 12px 32px -10px rgba(25,35,55,.18)); } .ds-live-dot { width: 12px; height: 12px; margin-bottom: auto; border-radius: 50%; background: var(--green, #1e9e4a); } .ds-ink-title { margin: 0; font-size: 20px; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; } .ds-ink-caption { margin: 6px 0 0; font-size: 14px; line-height: 1.4; color: var(--inverse-ink-2, #b9bcc2); }"
+    },
+    {
+      "name": "Smart Stack",
+      "kind": "custom",
+      "refersTo": "widget",
+      "description": "Large widget of scroll-snapped project cards with two layered peeks beneath and page dots.",
+      "html": "<section class=\"ds-stack\" aria-roledescription=\"carousel\" aria-label=\"Projects\"><div class=\"ds-stack-layers\" aria-hidden=\"true\"><i></i><i></i></div><div class=\"ds-stack-track\" tabindex=\"0\"><article class=\"ds-stack-card\"><h2>Vitalis</h2><p>Documentation-first healthcare MIS.</p></article><article class=\"ds-stack-card\"><h2>Horde</h2><p>Docker-free PHP stack manager.</p></article></div><div class=\"ds-stack-dots\"><button type=\"button\" aria-label=\"Show Vitalis\" aria-current=\"true\"></button><button type=\"button\" aria-label=\"Show Horde\"></button></div></section>",
+      "css": ".ds-stack { font-family: Onest, system-ui, sans-serif; position: relative; width: 360px; height: 260px; margin-bottom: 24px; color: var(--ink, #17181b); } .ds-stack-layers i { position: absolute; left: 20px; right: 20px; bottom: -11px; height: 40px; border-radius: 0 0 30px 30px; background: color-mix(in srgb, var(--widget, #fdfdfc) 82%, var(--ink, #17181b) 8%); box-shadow: var(--shadow, 0 1px 2px rgba(25,35,55,.06), 0 12px 32px -10px rgba(25,35,55,.18)); } .ds-stack-layers i + i { left: 42px; right: 42px; bottom: -21px; z-index: -1; background: color-mix(in srgb, var(--widget, #fdfdfc) 64%, var(--ink, #17181b) 12%); } .ds-stack-track { position: relative; display: flex; height: 100%; border-radius: 30px; background: var(--widget, #fdfdfc); box-shadow: var(--shadow, 0 1px 2px rgba(25,35,55,.06), 0 12px 32px -10px rgba(25,35,55,.18)); overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; } .ds-stack-track:focus-visible { outline: 2.5px solid var(--amber, #ff9f0a); outline-offset: 4px; } .ds-stack-card { flex: 0 0 100%; box-sizing: border-box; padding: 26px 26px 40px; scroll-snap-align: start; scroll-snap-stop: always; } .ds-stack-card h2 { margin: 0 0 10px; font-size: 28px; font-weight: 800; line-height: 1.05; letter-spacing: -0.03em; } .ds-stack-card p { margin: 0; font-size: 15px; color: var(--ink-2, #565a62); } .ds-stack-dots { position: absolute; left: 0; right: 0; bottom: 14px; display: flex; justify-content: center; gap: 4px; } .ds-stack-dots button { display: grid; place-items: center; width: 22px; height: 22px; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; } .ds-stack-dots button::before { content: ''; width: 7px; height: 7px; border-radius: 999px; background: var(--hair-strong, rgba(23,24,27,.16)); transition: width .45s cubic-bezier(0.3,1.25,0.5,1), background .3s; } .ds-stack-dots button[aria-current='true']::before { width: 20px; background: var(--ink, #17181b); } .ds-stack-dots button:focus-visible { outline: 2.5px solid var(--amber, #ff9f0a); outline-offset: 1px; }"
+    },
+    {
+      "name": "Browser Frame (empty state)",
+      "kind": "custom",
+      "refersTo": "browser-frame",
+      "description": "16:10 screenshot slot; shows an honest dot-grid empty state until an image is set in data.ts.",
+      "html": "<figure class=\"ds-browser\"><div class=\"ds-browser-bar\" aria-hidden=\"true\"><span class=\"ds-browser-dots\"><i></i><i></i><i></i></span><span class=\"ds-browser-url\">github.com/zentaichi/horde</span></div><div class=\"ds-browser-view\"><div class=\"ds-browser-empty\"><span>Screenshot coming soon</span></div></div></figure>",
+      "css": ".ds-browser { font-family: Onest, system-ui, sans-serif; width: 320px; margin: 0; border-radius: 18px; background: var(--widget-2, #f3f4f6); border: 1px solid var(--hair, rgba(23,24,27,.09)); overflow: hidden; } .ds-browser-bar { display: flex; align-items: center; gap: 12px; height: 34px; padding: 0 12px; border-bottom: 1px solid var(--hair, rgba(23,24,27,.09)); } .ds-browser-dots { display: flex; gap: 6px; } .ds-browser-dots i { width: 9px; height: 9px; border-radius: 50%; background: var(--hair-strong, rgba(23,24,27,.16)); } .ds-browser-url { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 3px 10px; border-radius: 8px; background: var(--widget, #fdfdfc); font-size: 12px; color: var(--ink-2, #565a62); text-align: center; } .ds-browser-view { aspect-ratio: 16 / 10; } .ds-browser-empty { height: 100%; display: flex; align-items: center; justify-content: center; background-image: radial-gradient(var(--hair-strong, rgba(23,24,27,.16)) 1px, transparent 1px); background-size: 16px 16px; } .ds-browser-empty span { font-size: 13px; font-weight: 600; color: var(--ink-2, #565a62); }"
+    },
+    {
+      "name": "Status Label",
+      "kind": "chip",
+      "refersTo": "status-live",
+      "description": "Coloured dot plus word: green for live, amber text for in development, ink two for archived.",
+      "html": "<span class=\"ds-status ds-status-live\"><i aria-hidden=\"true\"></i>Production</span> <span class=\"ds-status ds-status-build\"><i aria-hidden=\"true\"></i>In development</span> <span class=\"ds-status\"><i aria-hidden=\"true\"></i>Archived</span>",
+      "css": ".ds-status { font-family: Onest, system-ui, sans-serif; display: inline-flex; align-items: center; gap: 6px; margin-right: 14px; font-size: 13px; font-weight: 600; white-space: nowrap; color: var(--ink-2, #565a62); } .ds-status i { width: 7px; height: 7px; border-radius: 50%; background: currentColor; } .ds-status-live { color: var(--green-text, #157a38); } .ds-status-build { color: var(--amber-text, #9a5b00); }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The amber action. One per view.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">ernest.endrino@gmail.com</a>",
+      "css": ".ds-btn-primary { font-family: Onest, system-ui, sans-serif; display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 18px; background: var(--amber, #ff9f0a); color: var(--amber-ink, #241500); font-size: 17px; font-weight: 700; text-decoration: none; transition: transform .45s cubic-bezier(0.3,1.25,0.5,1), box-shadow .3s; } .ds-btn-primary:hover { transform: translateY(-1px); box-shadow: var(--shadow-lift, 0 2px 4px rgba(25,35,55,.07), 0 22px 44px -14px rgba(25,35,55,.26)); } .ds-btn-primary:active { transform: scale(.96); transition-duration: .15s; } .ds-btn-primary:focus-visible { outline: 2.5px solid var(--amber, #ff9f0a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Inset grey button beside the primary, e.g. copy address.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"8\" y=\"8\" width=\"14\" height=\"14\" rx=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/></svg><span>Copy address</span></button>",
+      "css": ".ds-btn-secondary { font-family: Onest, system-ui, sans-serif; display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 20px; border: 0; border-radius: 18px; background: var(--widget-2, #f3f4f6); color: var(--ink, #17181b); font-size: 15px; font-weight: 600; cursor: pointer; transition: transform .45s cubic-bezier(0.3,1.25,0.5,1); } .ds-btn-secondary:active { transform: scale(.95); transition-duration: .15s; } .ds-btn-secondary:focus-visible { outline: 2.5px solid var(--amber, #ff9f0a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Underlined link whose hairline underline turns amber on hover.",
+      "html": "<a class=\"ds-text-link\" href=\"#\">Source on GitHub <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a>",
+      "css": ".ds-text-link { font-family: Onest, system-ui, sans-serif; display: inline-flex; align-items: center; gap: 4px; font-size: 15px; font-weight: 600; color: var(--ink, #17181b); text-decoration: underline; text-decoration-color: var(--hair-strong, rgba(23,24,27,.16)); text-decoration-thickness: 1.5px; text-underline-offset: 4px; transition: text-decoration-color .25s; } .ds-text-link:hover { text-decoration-color: var(--amber, #ff9f0a); } .ds-text-link:focus-visible { outline: 2.5px solid var(--amber, #ff9f0a); outline-offset: 3px; border-radius: 10px; }"
+    },
+    {
+      "name": "Dock",
+      "kind": "nav",
+      "refersTo": "dock",
+      "description": "Floating glass contact dock with the amber Email item first.",
+      "html": "<nav class=\"ds-dock\" aria-label=\"Contact\"><a class=\"ds-dock-item ds-dock-primary\" href=\"#\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"/><path d=\"m22 7-10 6L2 7\"/></svg><span>Email me</span></a><a class=\"ds-dock-item\" href=\"#\"><span>LinkedIn</span></a><a class=\"ds-dock-item\" href=\"#\"><span>GitHub</span></a><a class=\"ds-dock-item\" href=\"#\"><span>Resume</span></a></nav>",
+      "css": ".ds-dock { font-family: Onest, system-ui, sans-serif; display: inline-flex; gap: 6px; padding: 7px; border-radius: 26px; background: var(--dock, rgba(253,253,252,.78)); border: 1px solid var(--hair, rgba(23,24,27,.09)); box-shadow: var(--shadow-lift, 0 2px 4px rgba(25,35,55,.07), 0 22px 44px -14px rgba(25,35,55,.26)); backdrop-filter: blur(18px) saturate(1.4); -webkit-backdrop-filter: blur(18px) saturate(1.4); } .ds-dock-item { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 16px; border-radius: 19px; color: var(--ink, #17181b); font-size: 15px; font-weight: 600; white-space: nowrap; text-decoration: none; transition: transform .45s cubic-bezier(0.3,1.25,0.5,1), background .25s; } .ds-dock-item:hover { background: var(--widget-2, #f3f4f6); } .ds-dock-item:active { transform: scale(.92); transition-duration: .15s; } .ds-dock-item:focus-visible { outline: 2.5px solid var(--amber, #ff9f0a); outline-offset: 3px; } .ds-dock-primary, .ds-dock-primary:hover { padding: 0 20px; background: var(--amber, #ff9f0a); color: var(--amber-ink, #241500); }"
+    },
+    {
+      "name": "Z Mark",
+      "kind": "custom",
+      "refersTo": "button-primary",
+      "description": "The character mark: amber face, blinking eyes, Z mouth. Moods: idle (blink, eyes follow pointer), wink on email copy, sleep after 11pm PHT.",
+      "html": "<svg class=\"ds-zmark\" width=\"72\" height=\"72\" viewBox=\"0 0 40 40\" aria-hidden=\"true\"><rect class=\"ds-zmark-face\" x=\"1\" y=\"1\" width=\"38\" height=\"38\" rx=\"11.5\"/><ellipse class=\"ds-zmark-eye\" cx=\"14\" cy=\"16.5\" rx=\"2.6\" ry=\"3.3\"/><ellipse class=\"ds-zmark-eye ds-zmark-eye-r\" cx=\"26\" cy=\"16.5\" rx=\"2.6\" ry=\"3.3\"/><path class=\"ds-zmark-mouth\" d=\"M15 24.5h10l-10 6h10\"/></svg>",
+      "css": ".ds-zmark { overflow: visible; } .ds-zmark-face { fill: var(--amber, #ff9f0a); } .ds-zmark-eye { fill: var(--amber-ink, #241500); transform-box: fill-box; transform-origin: center; animation: ds-blink 5.2s infinite; } .ds-zmark-eye-r { animation-delay: .04s; } .ds-zmark-mouth { fill: none; stroke: var(--amber-ink, #241500); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; transform-box: fill-box; transform-origin: center; transition: transform .45s cubic-bezier(0.3,1.25,0.5,1); } .ds-zmark:hover .ds-zmark-mouth { transform: scale(1.08); } @keyframes ds-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } } @media (prefers-reduced-motion: reduce) { .ds-zmark-eye { animation: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Widget Home Screen",
+    "overview": "The portfolio is a phone home screen laid flat on the desktop. Every fact is a widget at its honest size: small for a status or a single number, medium for a job or a list, large for a flagship project or the name. Widgets sit on a calm authored wallpaper of soft slate-blue and sand waves (deep slate and umber at night), with continuous rounded corners, one soft two-layer contact shadow, and a single ink widget for the strongest status. A floating glass dock carries contact, the way a phone dock carries the apps you reach for most.\n\nThe system is quiet and physical. There is one typeface (Onest), heavy at 800 for names, titles and widget figures, regular for reading. Colour is almost entirely neutral: near-white or charcoal widgets, ink text in three steps. Amber is the colour of the action and green is the colour of something live, and both stay rare enough to read as signals. Motion is spring and settle: widgets press with one spring and lift two pixels on hover, the grid \"unlocks\" into place on load, the dock rises, and the Smart Stack snaps between projects horizontally so it never captures page scroll.\n\nThe build rejects the dark hero with glowing pills over a uniform card grid, and the bare text list. Glow, purple, and gradient text have no place here.",
+    "keyCharacteristics": [
+      "Widgets in four honest sizes (s, m, l, hero) on a 6-column grid that folds to 4 and then 2 columns.",
+      "Continuous corners: 30px widgets (26px on mobile), 18px for anything nested inside one.",
+      "A soft two-layer contact shadow at rest and a deeper lift on hover; no glow.",
+      "Onest only, with 800-weight figures and titles and tabular numerals for numbers.",
+      "Amber for the action, green for live status, neutrals for everything else.",
+      "A living Z mark that blinks, watches the pointer, winks when the email is copied, and sleeps after 11pm PHT."
+    ],
+    "rules": [
+      {
+        "name": "The Action Amber Rule",
+        "body": "An amber fill means \"press this\": the primary button, the dock's Email, the resume tile. The Z mark's face and the interaction affordances (focus ring, selection, caret, link-underline hover) are the only other amber. If a surface is amber and isn't tappable or the mark, it's wrong.",
+        "section": "colors"
+      },
+      {
+        "name": "The Live Green Rule",
+        "body": "Green means something is live right now: open to work, in production, active. It appears as a plain dot, sometimes with a word. It is never a button, a background, or decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Mode Rule",
+        "body": "Every colour is written twice, once in `:root` and once in `.dark`. A new colour without a dark value isn't finished.",
+        "section": "colors"
+      },
+      {
+        "name": "The Heavy Figure Rule",
+        "body": "Names, titles and numbers are 800 with negative tracking. Everything else is 400 to 700.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Clock Rule",
+        "body": "Any number that can change or be compared (the clock, metrics, experience periods) uses tabular numerals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Contact Shadow Rule",
+        "body": "Widgets cast a soft two-layer contact shadow, never a glow, a coloured shadow, or a hard offset. Hover means lift (deeper shadow, up 2px), not light.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Nested Corner Rule",
+        "body": "An inner surface's radius is always smaller than its container's: 30 → 18 → 12 → 8. Never put a 30px corner inside a widget.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do give every fact a widget at its honest size: small for one status or number, medium for a job or list, large for a project.",
+      "Do keep widgets at 30px (26px mobile) and nested surfaces at 18px or smaller.",
+      "Do use the two-layer Rest shadow on every widget and the Lift shadow only for hover and the dock.",
+      "Do press with the spring easing and arrive with the settle easing.",
+      "Do set names, titles and widget figures in Onest 800 with negative tracking, and numbers with tabular numerals.",
+      "Do write every new colour for both `:root` and `.dark`.",
+      "Do show status as a coloured dot plus a word.",
+      "Do add real project screenshots by dropping the file in `public/projects/` and setting the project's `image` field in `components/portfolio/data.ts`; until then, leave the honest \"Screenshot coming soon\" state."
+    ],
+    "donts": [
+      "Don't add glow: no coloured shadows, neon edges or blurred light behind widgets.",
+      "Don't use purple, and don't use gradient text.",
+      "Don't put a small label, kicker or eyebrow above a heading; let the heading or widget heading name the content.",
+      "Don't use amber for anything except the action (and the Z mark and focus affordances).",
+      "Don't use green for anything except live status.",
+      "Don't use placeholder or fabricated imagery in a browser frame.",
+      "Don't let the Smart Stack or any widget take over vertical page scroll.",
+      "Don't add a second typeface for headings."
+    ]
+  }
+}

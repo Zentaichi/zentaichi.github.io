@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Resume - Your Name</title>
+  <title>Ernest Endrino — Full-Stack Developer</title>
   <style>
     * {
       margin: 0;
@@ -13,7 +13,7 @@
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-      line-height: 1.6;
+      line-height: 1.55;
       color: #1a1a1a;
       background: white;
       padding: 40px;
@@ -22,54 +22,57 @@
     }
 
     header {
-      margin-bottom: 30px;
-      border-bottom: 2px solid #0ea5e9;
-      padding-bottom: 20px;
+      margin-bottom: 26px;
+      border-bottom: 2px solid #b83215;
+      padding-bottom: 18px;
     }
 
     h1 {
       font-size: 32px;
       font-weight: 700;
-      margin-bottom: 5px;
-      color: #0f172a;
+      margin-bottom: 4px;
+      color: #14181a;
+      letter-spacing: -0.02em;
     }
 
     .subtitle {
-      font-size: 16px;
-      color: #0ea5e9;
+      font-size: 15px;
+      color: #b83215;
       font-weight: 600;
       margin-bottom: 10px;
     }
 
     .contact-info {
       font-size: 13px;
-      color: #666;
+      color: #555;
       display: flex;
-      gap: 20px;
+      gap: 8px 20px;
       flex-wrap: wrap;
     }
 
     .contact-info a {
-      color: #0ea5e9;
+      color: #2c5d70;
       text-decoration: none;
     }
 
     section {
-      margin-bottom: 25px;
+      margin-bottom: 22px;
     }
 
     h2 {
-      font-size: 18px;
+      font-size: 16px;
       font-weight: 700;
-      color: #0f172a;
-      margin-bottom: 12px;
-      margin-top: 20px;
-      border-bottom: 1px solid #e2e8f0;
-      padding-bottom: 8px;
+      color: #14181a;
+      margin-bottom: 10px;
+      margin-top: 18px;
+      border-bottom: 1px solid #d7dbd5;
+      padding-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
     }
 
     .job, .education, .project {
-      margin-bottom: 18px;
+      margin-bottom: 16px;
       page-break-inside: avoid;
     }
 
@@ -77,70 +80,88 @@
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      margin-bottom: 5px;
+      margin-bottom: 4px;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 8px;
     }
 
     .job-title, .degree {
       font-weight: 700;
-      font-size: 15px;
-      color: #0f172a;
+      font-size: 14px;
+      color: #14181a;
     }
 
     .company, .school {
       font-weight: 600;
-      color: #0ea5e9;
-      font-size: 14px;
+      color: #2c5d70;
+      font-size: 13px;
     }
 
     .job-period, .edu-period {
+      font-size: 12px;
+      color: #666;
+      font-style: italic;
+      white-space: nowrap;
+    }
+
+    .project-title {
+      font-weight: 700;
       font-size: 13px;
+      color: #14181a;
+      margin-top: 10px;
+    }
+
+    .project-meta {
+      font-size: 12px;
       color: #666;
       font-style: italic;
     }
 
-    .job-description, .project-description {
-      font-size: 14px;
-      color: #444;
-      margin-top: 8px;
-      line-height: 1.5;
-    }
-
     ul {
-      margin-left: 20px;
-      margin-top: 8px;
-      font-size: 14px;
-      color: #444;
+      margin-left: 18px;
+      margin-top: 6px;
+      font-size: 13px;
+      color: #333;
     }
 
     li {
-      margin-bottom: 6px;
+      margin-bottom: 4px;
       line-height: 1.5;
+    }
+
+    .summary {
+      font-size: 13px;
+      color: #333;
+      line-height: 1.6;
     }
 
     .skills-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: 15px;
-      margin-top: 10px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px 20px;
+      margin-top: 8px;
     }
 
     .skill-category {
-      font-size: 14px;
+      font-size: 13px;
     }
 
     .skill-category strong {
-      color: #0f172a;
+      color: #14181a;
       font-weight: 700;
       display: block;
-      margin-bottom: 5px;
+      margin-bottom: 2px;
     }
 
     .skill-category span {
-      color: #666;
-      font-size: 13px;
+      color: #555;
+      font-size: 12px;
       line-height: 1.5;
+    }
+
+    .inline-list {
+      font-size: 13px;
+      color: #333;
     }
 
     @media print {
@@ -156,19 +177,29 @@
 </head>
 <body>
   <header>
-    <h1>Your Name</h1>
-    <div class="subtitle">Full Stack Developer</div>
+    <h1>Ernest Endrino</h1>
+    <div class="subtitle">Full-Stack Developer | Laravel · Vue.js · TypeScript</div>
     <div class="contact-info">
-      <span>📍 San Francisco, CA</span>
-      <span>📧 <a href="mailto:your.email@example.com">your.email@example.com</a></span>
-      <span>💼 <a href="https://linkedin.com/in/yourprofile">linkedin.com/in/yourprofile</a></span>
-      <span>🔗 <a href="https://github.com/yourprofile">github.com/yourprofile</a></span>
+      <span>Quezon City, Metro Manila, Philippines</span>
+      <span><a href="mailto:ernest.endrino@gmail.com">ernest.endrino@gmail.com</a></span>
+      <span>+63 993 441 0047</span>
+      <span><a href="https://linkedin.com/in/zentaichi">linkedin.com/in/zentaichi</a></span>
+      <span><a href="https://zentaichi.me">zentaichi.me</a></span>
+      <span><a href="https://github.com/zentaichi">github.com/zentaichi</a></span>
     </div>
   </header>
 
   <section>
-    <h2>Professional Summary</h2>
-    <p>Full-stack developer with 5+ years of experience building scalable web applications. Passionate about creating accessible, performant interfaces and robust backend systems. Proven track record of delivering high-quality software in fast-paced environments.</p>
+    <h2>Summary</h2>
+    <p class="summary">
+      Full-stack developer (Laravel, Vue.js) with 2+ years of experience building and maintaining
+      information systems for Philippine government agencies and universities. Sole developer and lead
+      maintainer of a national law enforcement agency's operations reporting system inherited from multiple
+      prior developers: cut report exports from 20–30 minutes to 1–5 minutes, eliminated duplicate-report
+      race conditions, and resolved legacy technical debt. Co-built production authentication and RBAC for a
+      national government examination platform. Experienced with WebAuthn passkeys, 2FA, OTP, JWT, Data
+      Privacy Act and OWASP-aligned practices, and AI-assisted development. BSIT, Magna Cum Laude.
+    </p>
   </section>
 
   <section>
@@ -177,63 +208,123 @@
     <div class="job">
       <div class="job-header">
         <div>
-          <div class="job-title">Senior Full Stack Engineer</div>
-          <div class="company">Tech Company Inc.</div>
+          <div class="job-title">Full-Stack Developer</div>
+          <div class="company">Wizzard Technologies Inc.</div>
         </div>
-        <div class="job-period">Jan 2022 – Present</div>
+        <div class="job-period">June 2024 – Present</div>
       </div>
+
+      <div class="project-title">National Law Enforcement Agency — Operations Reporting System <span class="project-meta">(sole developer and lead maintainer)</span></div>
       <ul>
-        <li>Led development of customer-facing dashboard used by 50K+ users, improving performance by 40%</li>
-        <li>Architected microservices infrastructure reducing API response time from 2s to 200ms</li>
-        <li>Mentored 3 junior developers and established best practices for code quality and testing</li>
-        <li>Implemented real-time notifications system processing 1M+ events daily with 99.9% uptime</li>
+        <li>Cut report exports on 50,000+ row datasets from 20–30 minutes to 1–5 minutes by refactoring inefficient query builders and switching the export library to FastExcel; resolved inherited technical debt including manual max+1 ID assignment and N+1 queries.</li>
+        <li>Protected report generation (4 report types plus a combined report) from race conditions using idempotency keys, database locks, and unique constraints, eliminating frequent duplicate reports and metadata.</li>
+        <li>Implemented Transparent Data Encryption (TDE) on the project's MySQL database.</li>
+        <li>Mitigated critical PHP2Shell RCE vulnerabilities (CVE-2026-109618 / CVE-2026-109619) on PHP 7.4 using the workaround recommended in the PHP documentation. Sole developer of the permanent fix — a Laravel 6 → 8 → 13 and PHP 8.5.12 upgrade — currently in internal testing ahead of endorsement.</li>
+        <li>Implemented WebAuthn passkeys, 2FA, and Spatie RBAC for Phase 2 as sole developer, and rebuilt a broken one-to-one real-time chat (text, image upload, online status) with Laravel Reverb and Pusher; both are pre-production.</li>
+        <li>Write PHPUnit unit and feature tests and review pull requests.</li>
+      </ul>
+
+      <div class="project-title">National Government Agency — Online Examination System</div>
+      <ul>
+        <li>Full-stack work (Laravel, Vue.js, MS SQL) on an examination platform with an admin dashboard, exam scheduling, a multi-format question bank, and an examinee portal.</li>
+        <li>Built authentication and access control as one of two developers (50/50 split), rolled out to production: Laravel Spatie RBAC with 4 roles plus custom roles and permissions, email OTP, JWT, and email verification.</li>
+        <li>Built a proof-of-concept hands-on exam: examinees submit .docx, .xlsx, and .pptx files, and a custom OOXML parser extracts page size, paragraph and word counts, and other properties for automated grading.</li>
+      </ul>
+
+      <div class="project-title">University Management System <span class="project-meta">(4-developer team)</span></div>
+      <ul>
+        <li>Owned full-stack development (API and frontend) of the Student Portal module; provided on-call support when support tickets piled up.</li>
+        <li>Diagnosed and fixed a DomPDF breaking change that silently stripped institutional logos from exported PDF headers.</li>
+      </ul>
+
+      <div class="project-title">Barangay Information System <span class="project-meta">(LGU, 2-person team, in progress)</span></div>
+      <ul>
+        <li>Own the majority of backend logic (controllers, APIs, database schema); built session management and 2FA.</li>
+        <li>Documented the API with Scramble (OpenAPI), validated input with Zod, used Redis for Laravel caching, tested with Vitest and Playwright, and contributed React and TypeScript frontend work.</li>
+      </ul>
+
+      <div class="project-title">Across projects</div>
+      <ul>
+        <li>Apply Data Privacy Act (RA 10173) and OWASP practices (PII anonymization, input validation, SQL injection and XSS prevention), including when using AI tools such as Copilot, Claude, and DeepSeek.</li>
+        <li>Work within existing CI/CD pipelines (GitHub Actions, internal VM deployments, dependency checks) and Scrum/Agile sprints.</li>
+        <li>Mentored 3 interns (January–March 2026) on full-stack development, Scrum/Agile, Docker, and internal Apache/IIS deployment; they built and demoed a dental clinic management system.</li>
       </ul>
     </div>
 
     <div class="job">
       <div class="job-header">
         <div>
-          <div class="job-title">Full Stack Engineer</div>
-          <div class="company">StartUp Labs</div>
+          <div class="job-title">Full-Stack Developer (Intern)</div>
+          <div class="company">Wizzard Technologies Inc.</div>
         </div>
-        <div class="job-period">Jun 2020 – Dec 2021</div>
+        <div class="job-period">February 2024 – May 2024</div>
       </div>
       <ul>
-        <li>Built and shipped 5 production features from design to deployment</li>
-        <li>Designed and implemented authentication system handling 100K+ monthly active users</li>
-        <li>Optimized database queries reducing query time by 60% across 20+ endpoints</li>
-        <li>Collaborated with product team to deliver features ahead of schedule</li>
+        <li>Developed core features for HRIS and OES systems, including custom notification trackers and activity audit trail functions.</li>
+        <li>Implemented database design conventions and performed system-wide debugging using Laravel, Vue.js, and MSSQL.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Personal Projects</h2>
+
+    <div class="project">
+      <div class="job-header">
+        <div class="job-title">Vitalis</div>
+        <span class="project-meta">github.com/Zentaichi/vitalis · v0.19.1, local development</span>
+      </div>
+      <ul>
+        <li>Healthcare management system for small independent clinics: Laravel 13 (PHP 8.4) API with PostgreSQL and Redis, a Node 24 / Express 5 / TSOA gateway, and a React 19 / TypeScript SPA in a Docker Compose monorepo.</li>
+        <li>Built appointment scheduling, patient records, Sanctum authentication, role-based permissions, and doctor encounter notes (SOAP, vitals, prescriptions), with OpenAPI docs via Scramble and TSOA.</li>
+        <li>Designed an append-only, SHA-256 hash-chained audit log with PHI redaction and tamper verification; PHPUnit-tested, with GitHub Actions CI running linting, tests, and dependency security audits.</li>
       </ul>
     </div>
 
-    <div class="job">
+    <div class="project">
       <div class="job-header">
-        <div>
-          <div class="job-title">Frontend Developer</div>
-          <div class="company">Digital Agency</div>
-        </div>
-        <div class="job-period">Jan 2019 – May 2020</div>
+        <div class="job-title">Horde</div>
+        <span class="project-meta">github.com/Zentaichi/horde · WIP</span>
       </div>
       <ul>
-        <li>Developed responsive web applications for 15+ clients using React and TypeScript</li>
-        <li>Improved Core Web Vitals scores, increasing page speed by 35%</li>
-        <li>Implemented comprehensive test suite with 85%+ coverage</li>
+        <li>Electron, Vue 3, and TypeScript desktop app that manages multiple local PHP versions and portable database servers (MySQL, PostgreSQL, MariaDB) without Docker; Vitest unit tests.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="job-header">
+        <div class="job-title">Sleepyhead CLI</div>
+        <span class="project-meta">github.com/Zentaichi/sleepyhead-cli · WIP</span>
+      </div>
+      <ul>
+        <li>Guided TypeScript CLI for hardening MariaDB/MySQL with Transparent Data Encryption, using a validate → preview → execute → verify workflow with automatic backups and rollback.</li>
       </ul>
     </div>
   </section>
 
   <section>
     <h2>Education</h2>
+    <div class="education">
+      <div class="edu-header">
+        <div>
+          <div class="degree">Bachelor of Science in Information Technology, Magna Cum Laude</div>
+          <div class="school">STI College Novaliches</div>
+        </div>
+        <div class="edu-period">Sep 2020 – Jul 2024</div>
+      </div>
+      <ul>
+        <li>Capstone: web-based sales and inventory management system with chatbot integration for CJ Industrial Engineering Services; integrated the Tawk.to chatbot and PayPal billing API and digitized supplier documentation.</li>
+      </ul>
+    </div>
 
     <div class="education">
       <div class="edu-header">
         <div>
-          <div class="degree">Bachelor of Science in Computer Science</div>
-          <div class="school">University of California</div>
+          <div class="degree">Senior High School Diploma (STEM)</div>
+          <div class="school">De La Salle Araneta University</div>
         </div>
-        <div class="edu-period">2015 – 2019</div>
+        <div class="edu-period">Jun 2018 – Mar 2020</div>
       </div>
-      <p style="font-size: 14px; color: #666; margin-top: 5px;">Relevant Coursework: Data Structures, Web Development, Databases, Software Engineering, Operating Systems</p>
     </div>
   </section>
 
@@ -241,50 +332,51 @@
     <h2>Skills</h2>
     <div class="skills-grid">
       <div class="skill-category">
-        <strong>Frontend</strong>
-        <span>React, TypeScript, Next.js, Tailwind CSS, Vue.js, Redux</span>
+        <strong>Core</strong>
+        <span>PHP, Laravel, Vue.js, Nuxt.js, TypeScript, JavaScript, Tailwind CSS, REST APIs, MySQL, Microsoft SQL Server, PostgreSQL</span>
       </div>
       <div class="skill-category">
-        <strong>Backend</strong>
-        <span>Node.js, Python, PostgreSQL, MongoDB, GraphQL, REST APIs</span>
+        <strong>Auth &amp; Security</strong>
+        <span>Laravel Spatie (RBAC), WebAuthn passkeys, 2FA, JWT, email OTP, Data Privacy Act (RA 10173), OWASP practices, MySQL Transparent Data Encryption, audit trails</span>
       </div>
       <div class="skill-category">
-        <strong>Tools & Platforms</strong>
-        <span>Git, Docker, AWS, Vercel, GitHub Actions, Linux</span>
+        <strong>Real-time &amp; Reliability</strong>
+        <span>Laravel Reverb, Pusher, WebSockets, query optimization, idempotency keys, database locking</span>
       </div>
       <div class="skill-category">
-        <strong>Other</strong>
-        <span>Agile, Testing, Performance Optimization, System Design</span>
+        <strong>DevOps &amp; Tooling</strong>
+        <span>Git, GitHub, Gitea, GitHub Actions (CI/CD), Docker and Docker Compose (local development and internal staging), Nginx, Apache, IIS, Composer, Postman, OpenAPI (Scramble, TSOA)</span>
       </div>
-    </div>
-  </section>
-
-  <section>
-    <h2>Projects & Achievements</h2>
-
-    <div class="project">
-      <div class="job-header">
-        <div class="job-title">Portfolio Website</div>
-        <span style="color: #666; font-size: 13px;">Next.js, Tailwind CSS, Markdown</span>
+      <div class="skill-category">
+        <strong>Testing</strong>
+        <span>PHPUnit, Vitest, Playwright, manual end-to-end testing</span>
       </div>
-      <p class="project-description">Built a minimalist portfolio showcasing work with smooth scroll animations and glow effects. Integrated blog with markdown support and optimized for performance and SEO.</p>
-    </div>
-
-    <div class="project">
-      <div class="job-header">
-        <div class="job-title">Real-time Dashboard</div>
-        <span style="color: #666; font-size: 13px;">React, WebSocket, D3.js, Node.js</span>
+      <div class="skill-category">
+        <strong>Working Knowledge</strong>
+        <span>React.js (under 1 year professional), Node.js and Express (personal project), Redis (Laravel caching), Zod, Next.js (personal projects)</span>
       </div>
-      <p class="project-description">Developed real-time analytics dashboard displaying live metrics with interactive charts. Implemented WebSocket connections for sub-100ms latency updates.</p>
+      <div class="skill-category">
+        <strong>AI-Assisted Development</strong>
+        <span>GitHub Copilot, Claude Code, DeepSeek</span>
+      </div>
+      <div class="skill-category">
+        <strong>Methodology</strong>
+        <span>Scrum/Agile — sprint-based work, standups, iterative delivery</span>
+      </div>
     </div>
   </section>
 
   <section>
     <h2>Certifications</h2>
-    <ul>
-      <li>AWS Certified Solutions Architect – Associate (2023)</li>
-      <li>Google Cloud Associate Cloud Engineer (2022)</li>
-    </ul>
+    <p class="inline-list">
+      Database Foundations · SAP Business One Advance (Implementation &amp; Support) Training Course ·
+      Huawei Cloud: Cloud Basics, Development and Basic Concepts · Huawei Cloud: Network Foundations
+    </p>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <p class="inline-list">English (professional working) · Filipino (native or bilingual)</p>
   </section>
 </body>
 </html>
