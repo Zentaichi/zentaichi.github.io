@@ -143,6 +143,7 @@ export const projects: Project[] = [
     status: "Active",
     github: "https://github.com/Zentaichi/vitalis",
     technologies: ["Laravel 13", "React 19", "TypeScript", "PostgreSQL", "Docker"],
+    image: "/projects/vitalis_web.png",
   },
   {
     slug: "horde",
@@ -153,6 +154,7 @@ export const projects: Project[] = [
     status: "WIP",
     github: "https://github.com/Zentaichi/horde",
     technologies: ["Electron", "Vue 3", "TypeScript", "SQLite", "Vitest"],
+    image: "/projects/horde_app.png",
   },
   {
     slug: "sleepyhead",
@@ -163,6 +165,7 @@ export const projects: Project[] = [
     status: "WIP",
     github: "https://github.com/Zentaichi/sleepyhead-cli",
     technologies: ["TypeScript", "Node.js", "MariaDB", "MySQL", "Vitest"],
+    image: "/projects/sleepyhead_cli.png",
   },
 ];
 
