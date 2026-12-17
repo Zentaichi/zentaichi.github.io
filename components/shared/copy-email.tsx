@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { Check, Copy } from "lucide-react";
-import { WINK_EVENT } from "@/components/shared/z-mark";
 
 export function CopyEmail({ email }: { email: string }) {
   const [state, setState] = useState<"idle" | "copied" | "failed">("idle");
@@ -11,7 +10,6 @@ export function CopyEmail({ email }: { email: string }) {
     try {
       await navigator.clipboard.writeText(email);
       setState("copied");
-      window.dispatchEvent(new Event(WINK_EVENT));
     } catch {
       setState("failed");
     }

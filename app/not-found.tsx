@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/shared/site-header";
-import { ZMark } from "@/components/shared/z-mark";
+import { BrandLogo } from "@/components/shared/brand-logo";
 
 export const metadata: Metadata = {
   title: "404 — Page Not Found",
@@ -13,7 +13,7 @@ export default function NotFound() {
       <SiteHeader />
       <main id="main-content">
         <div className="w notfound">
-          <ZMark size={88} />
+          <BrandLogo size={88} />
           <h1 className="blog-title">Page not found</h1>
           <p>This page doesn’t exist, or it moved. The work and the writing are one tap away.</p>
           <div className="notfound-actions">

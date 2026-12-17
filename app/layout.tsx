@@ -75,7 +75,7 @@ export const metadata: Metadata = {
     images: ["/placeholder.png"],
   },
   icons: {
-    icon: [{ url: "/placeholder.ico" }],
+    icon: [{ url: "/zentaichi.ico" }],
   },
 };
 

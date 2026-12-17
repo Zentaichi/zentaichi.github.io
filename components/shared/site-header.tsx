@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useTheme } from "next-themes";
 import { Moon, Sun } from "lucide-react";
-import { ZMark } from "@/components/shared/z-mark";
+import { BrandLogo } from "@/components/shared/brand-logo";
 import { sections } from "@/components/portfolio/data";
 
 export function SiteHeader({ home = false }: { home?: boolean }) {
@@ -16,7 +16,7 @@ export function SiteHeader({ home = false }: { home?: boolean }) {
   return (
     <header className="site-header">
       <Link href="/" className="brand" aria-label="Zentaichi, home">
-        <ZMark size={36} />
+        <BrandLogo size={36} />
         <span>Zentaichi</span>
       </Link>
       <nav aria-label="Sections" className="site-nav">

@@ -181,36 +181,14 @@
   font-size: 14px;
 }
 
-/* ---------- The Z mark ---------- */
+/* ---------- Brand logo ---------- */
 
-.zmark { flex: none; overflow: visible; }
-.zmark-face { fill: var(--amber); }
-.zmark-eyes { transition: transform 0.35s var(--settle); }
-.zmark-eye { fill: var(--amber-ink); transform-box: fill-box; transform-origin: center; animation: blink 5.2s infinite; }
-.zmark-eye-r { animation-delay: 0.04s; }
-.zmark-closed { fill: none; stroke: var(--amber-ink); stroke-width: 2.4; stroke-linecap: round; opacity: 0; }
-.zmark-mouth { fill: none; stroke: var(--amber-ink); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; transform-box: fill-box; transform-origin: center; transition: transform 0.45s var(--spring); }
-.zmark-z { font: 800 9px var(--face), sans-serif; fill: var(--ink-2); opacity: 0; }
-
-.zmark[data-mood='wink'] .zmark-eye-r { opacity: 0; }
-.zmark[data-mood='wink'] .zmark-closed-r { opacity: 1; }
-.zmark[data-mood='wink'] .zmark-mouth { transform: scale(1.12) rotate(-4deg); }
-
-.zmark[data-mood='sleep'] .zmark-open { opacity: 0; }
-.zmark[data-mood='sleep'] .zmark-closed { opacity: 1; }
-.zmark[data-mood='sleep'] .zmark-z { animation: snooze 2.8s var(--settle) infinite; }
-
-.brand:hover .zmark-mouth, .contact:hover .zmark-mouth { transform: scale(1.08); }
-.brand:hover .zmark-eye { transform: scaleY(1.15); }
-
-@keyframes blink {
-  0%, 92%, 100% { transform: scaleY(1); }
-  95% { transform: scaleY(0.1); }
-}
-@keyframes snooze {
-  0% { opacity: 0; transform: translate(0, 4px); }
-  30% { opacity: 1; }
-  100% { opacity: 0; transform: translate(4px, -6px); }
+.brand-logo {
+  display: inline-block;
+  flex: none;
+  background-color: currentColor;
+  -webkit-mask: url('/zentaichi_logo.svg') center / contain no-repeat;
+  mask: url('/zentaichi_logo.svg') center / contain no-repeat;
 }
 
 /* ---------- Widgets ---------- */
@@ -645,7 +623,7 @@
 .post-prose > h1:first-child { display: none; }
 
 .notfound { max-width: 640px; margin: 8vh auto 0; text-align: center; padding: clamp(32px, 6vw, 56px); }
-.notfound .zmark { margin: 0 auto 22px; }
+.notfound .brand-logo { margin: 0 auto 22px; }
 .notfound p { margin-top: 12px; color: var(--ink-2); }
 .notfound-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
 
@@ -709,5 +687,4 @@
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
-  .zmark-eye { animation: none !important; }
 }

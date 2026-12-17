@@ -3,7 +3,7 @@ import { ArrowUpRight, Building2, Download, FileText, GraduationCap, Landmark, S
 import type { BlogPostMeta } from "@/lib/blog";
 import { SiteHeader } from "@/components/shared/site-header";
 import { Dock } from "@/components/shared/dock";
-import { ZMark } from "@/components/shared/z-mark";
+import { BrandLogo } from "@/components/shared/brand-logo";
 import { CopyEmail } from "@/components/shared/copy-email";
 import { LiveClock } from "@/components/portfolio/live-clock";
 import { SmartStack } from "@/components/portfolio/smart-stack";
@@ -306,7 +306,7 @@ export function HomeScreen({ posts }: { posts: BlogPostMeta[] }) {
               </ul>
             </div>
             <div className="contact-side">
-              <ZMark size={112} className="zmark-large" />
+              <BrandLogo size={112} />
               <dl>
                 <div><dt>Based in</dt><dd>{profile.location}</dd></div>
                 <div><dt>Time zone</dt><dd>{profile.timezone}</dd></div>
