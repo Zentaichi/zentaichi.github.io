@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { getSortedPostsData } from "@/lib/blog";
+import { ogImage } from "@/lib/seo";
 import { HomeScreen } from "@/components/portfolio/home-screen";
 
 const siteUrl = "https://zentaichi.me";
@@ -17,21 +18,14 @@ export const metadata: Metadata = {
       "Full-stack developer in Quezon City, Philippines, with 2+ years building Laravel and Vue.js information systems for government and enterprise clients, plus open-source developer tools.",
     url: siteUrl,
     type: "website",
-    images: [
-      {
-        url: "/placeholder.png",
-        width: 1200,
-        height: 630,
-        alt: "Ernest Endrino portfolio preview",
-      },
-    ],
+    images: [ogImage],
   },
   twitter: {
     card: "summary_large_image",
     title: "Ernest Endrino | Full-Stack Developer",
     description:
       "Full-stack developer in Quezon City, Philippines, with 2+ years building Laravel and Vue.js information systems for government and enterprise clients, plus open-source developer tools.",
-    images: ["/placeholder.png"],
+    images: [ogImage.url],
   },
 };
 

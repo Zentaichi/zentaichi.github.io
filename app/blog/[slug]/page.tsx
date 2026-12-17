@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getPostData, getAllPostSlugs } from "@/lib/blog";
+import { ogImage } from "@/lib/seo";
 import { BlogPostContent } from "@/components/blog/blog-post-content";
 
 const siteUrl = "https://zentaichi.me";
@@ -45,19 +46,16 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
       modifiedTime: post.updatedAt ?? post.date,
       tags: post.tags,
       images: [
-        {
-          url: post.image ?? "/placeholder.png",
-          width: 1200,
-          height: 630,
-          alt: `${post.title} preview image`,
-        },
+        post.image
+          ? { url: post.image, width: 1200, height: 630, alt: `${post.title} preview image` }
+          : ogImage,
       ],
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: post.excerpt,
-      images: [post.image ?? "/placeholder.png"],
+      images: [post.image ?? ogImage.url],
     },
   };
 }
@@ -79,7 +77,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     dateModified: post.updatedAt ?? post.date,
     mainEntityOfPage: `${siteUrl}/blog/${slug}/`,
     url: `${siteUrl}/blog/${slug}/`,
-    image: [post.image ?? `${siteUrl}/placeholder.png`],
+    image: [post.image ? `${siteUrl}${post.image}` : `${siteUrl}${ogImage.url}`],
     author: {
       "@type": "Person",
       name: "Ernest Endrino",

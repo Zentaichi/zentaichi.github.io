@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { getSortedPostsData } from "@/lib/blog";
+import { ogImage } from "@/lib/seo";
 import { SiteHeader } from "@/components/shared/site-header";
 import { Dock } from "@/components/shared/dock";
 
@@ -18,20 +19,13 @@ export const metadata: Metadata = {
     description: "Technical notes on development, architecture, and building for the web.",
     url: `${siteUrl}/blog/`,
     type: "website",
-    images: [
-      {
-        url: "/placeholder.png",
-        width: 1200,
-        height: 630,
-        alt: "Ernest Endrino blog preview",
-      },
-    ],
+    images: [ogImage],
   },
   twitter: {
     card: "summary_large_image",
     title: "Blog | Ernest Endrino",
     description: "Technical notes on development, architecture, and building for the web.",
-    images: ["/placeholder.png"],
+    images: [ogImage.url],
   },
 };
 

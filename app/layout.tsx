@@ -4,6 +4,7 @@ import { Onest } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { UmamiAnalytics } from "@/components/shared/umami-analytics";
 import { ThemeProvider } from "@/components/theme-provider";
+import { ogImage } from "@/lib/seo";
 import "./globals.css";
 
 const onest = Onest({
@@ -58,21 +59,14 @@ export const metadata: Metadata = {
     title: "Ernest Endrino | Full-Stack Developer",
     description:
       "Full-stack developer in Quezon City, Philippines, with 2+ years building Laravel and Vue.js information systems for government and enterprise clients, plus open-source developer tools.",
-    images: [
-      {
-        url: "/placeholder.png",
-        width: 1200,
-        height: 630,
-        alt: "Ernest Endrino portfolio preview",
-      },
-    ],
+    images: [ogImage],
   },
   twitter: {
     card: "summary_large_image",
     title: "Ernest Endrino | Full-Stack Developer",
     description:
       "Full-stack developer in Quezon City, Philippines, with 2+ years building Laravel and Vue.js information systems for government and enterprise clients, plus open-source developer tools.",
-    images: ["/placeholder.png"],
+    images: [ogImage.url],
   },
   icons: {
     icon: [{ url: "/zentaichi.ico" }],
