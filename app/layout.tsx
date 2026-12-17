@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { Onest } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { UmamiAnalytics } from "@/components/shared/umami-analytics";
+import { BalatroBackdrop } from "@/components/portfolio/balatro-backdrop";
 import { ThemeProvider } from "@/components/theme-provider";
 import { ogImage } from "@/lib/seo";
 import "./globals.css";
@@ -99,6 +100,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
+          <BalatroBackdrop />
           {children}
         </ThemeProvider>
         <Analytics />

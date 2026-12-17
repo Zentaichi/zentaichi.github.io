@@ -364,6 +364,9 @@ The unit of the system: one fact, one surface.
 ### Ink Widget
 The one inverted widget, kept for the strongest status ("Open to work"). Inverse background and text, a 12px Live Green dot at the top. Use at most one per screen.
 
+### Page Backdrop
+The whole site sits on the Balatro WebGL swirl (React Bits, `components/react-bits/balatro.tsx`): a fixed full-viewport layer above the wallpaper and behind every widget, painted in the wallpaper palette (slate and sand on the page ground in light, deep slate and umber in dark) with the gap colour set to the ground so the page edges melt into it. It is decorative only (the canvas is aria-hidden), takes no pointer events, pauses when the tab is hidden and respects reduced motion; the static wallpaper remains as the no-WebGL fallback.
+
 ### Smart Stack
 The signature component. A large widget holding the open-source projects as horizontally scroll-snapped cards (`scroll-snap-type: x mandatory`, one card per stop, `overscroll-behavior-x: contain`, so it never hijacks vertical scroll). Each card pairs a 28px 800 title, a status label, a short summary and a "Details" text link with a compact browser frame (copy 0.8fr, frame 1.2fr; stacked frame-first on mobile).
 - **Layered peeks:** two shallow layers sit under the bottom edge (11px and 21px down, inset 20px and 42px), each a little darker (`color-mix` of widget and ink at 82/8% and 64/12%) and carrying the Rest shadow, so the stack reads as more cards underneath.
