@@ -1,0 +1,26 @@
+name = "zentaichi"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "out"
+
+# Create once with `npx wrangler d1 create zentaichi` and paste the returned id here.
+# Apply the schema with `pnpm db:migrate:remote` (production) or `pnpm db:migrate:local`.
+[[d1_databases]]
+binding = "zentaichi"
+database_name = "zentaichi"
+database_id = "5136cd72-c9f2-4b68-a3de-9b48e76d090b"
+migrations_dir = "migrations"
+
+# Preview deployments (any branch other than production) write to a separate database
+# so testing never touches the real leaderboard, guestbook or canvas.
+# Create with `npx wrangler d1 create zentaichi-preview`.
+[[env.preview.d1_databases]]
+binding = "zentaichi_preview"
+database_name = "zentaichi-preview"
+database_id = "c3a20977-70c9-48e6-83eb-7a29c54d38c5"
+migrations_dir = "migrations"
+
+# Secrets are not stored here. Set them in the Pages dashboard (Settings > Variables and Secrets)
+# for both Production and Preview, or locally in `.dev.vars`:
+#   HMAC_SECRET       long random string, signs sessions and typing challenges
+#   TURNSTILE_SECRET  Turnstile secret key (omit locally to skip the human check)
+#   ADMIN_TOKEN       bearer token for /api/admin/* moderation endpoints
