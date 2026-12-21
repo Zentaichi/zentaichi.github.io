@@ -5,6 +5,7 @@ import { getSortedPostsData } from "@/lib/blog";
 import { ogImage } from "@/lib/seo";
 import { SiteHeader } from "@/components/shared/site-header";
 import { Dock } from "@/components/shared/dock";
+import { ViewCount } from "@/components/portfolio/view-count";
 
 const siteUrl = "https://zentaichi.me";
 
@@ -75,6 +76,7 @@ export default function BlogPage() {
                 <p className="w-caption">
                   {new Date(post.date).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
                   <span>{post.readingTime}</span>
+                  <ViewCount path={`/blog/${post.slug}/`} wrap />
                 </p>
                 <ArrowUpRight className="corner-arrow" size={18} strokeWidth={2.2} aria-hidden="true" />
               </Link>

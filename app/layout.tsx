@@ -5,6 +5,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { UmamiAnalytics } from "@/components/shared/umami-analytics";
 import { BalatroBackdrop } from "@/components/portfolio/balatro-backdrop";
 import { ThemeProvider } from "@/components/theme-provider";
+import { SiteRuntime } from "@/components/play/site-runtime";
 import { ogImage } from "@/lib/seo";
 import "./globals.css";
 
@@ -102,6 +103,7 @@ export default function RootLayout({
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           <BalatroBackdrop />
           {children}
+          <SiteRuntime />
         </ThemeProvider>
         <Analytics />
         <UmamiAnalytics />

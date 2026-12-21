@@ -6,6 +6,7 @@ import { useTheme } from "next-themes";
 import { Moon, Sun } from "lucide-react";
 import { BrandLogo } from "@/components/shared/brand-logo";
 import { sections } from "@/components/portfolio/data";
+import { unlock } from "@/lib/client/achievements";
 
 export function SiteHeader({ home = false }: { home?: boolean }) {
   const { resolvedTheme, setTheme } = useTheme();
@@ -25,11 +26,15 @@ export function SiteHeader({ home = false }: { home?: boolean }) {
             {section.label}
           </Link>
         ))}
+        <Link href="/play/" className="nav-play">Play</Link>
       </nav>
       <button
         type="button"
         className="icon-button"
-        onClick={() => setTheme(dark ? "light" : "dark")}
+        onClick={() => {
+          setTheme(dark ? "light" : "dark");
+          unlock("lights-out");
+        }}
         aria-label={dark ? "Switch to light appearance" : "Switch to dark appearance"}
       >
         {mounted ? dark ? <Sun size={18} strokeWidth={2} /> : <Moon size={18} strokeWidth={2} /> : <span className="icon-placeholder" />}

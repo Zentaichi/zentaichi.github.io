@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/shared/site-header";
 import { BrandLogo } from "@/components/shared/brand-logo";
+import { UnlockOnMount } from "@/components/play/unlock-on-mount";
 
 export const metadata: Metadata = {
   title: "404 — Page Not Found",
@@ -11,6 +12,7 @@ export default function NotFound() {
   return (
     <div className="screen">
       <SiteHeader />
+      <UnlockOnMount id="lost" />
       <main id="main-content">
         <div className="w notfound">
           <BrandLogo size={88} />

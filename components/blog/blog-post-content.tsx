@@ -3,6 +3,8 @@ import { ArrowLeft } from "lucide-react";
 import type { BlogPost } from "@/lib/blog";
 import { SiteHeader } from "@/components/shared/site-header";
 import { Dock } from "@/components/shared/dock";
+import { ViewCount } from "@/components/portfolio/view-count";
+import { ReadToEnd } from "@/components/blog/read-to-end";
 
 export function BlogPostContent({ post }: { post: BlogPost }) {
   return (
@@ -20,6 +22,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
               {new Date(post.date).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
             </time>{" "}
             · {post.readingTime}
+            <ViewCount path={`/blog/${post.slug}/`} prefix=" · " />
           </p>
           {post.tags && post.tags.length > 0 ? (
             <ul className="post-tags" aria-label="Tags">
@@ -29,6 +32,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
             </ul>
           ) : null}
           <div className="prose post-prose" dangerouslySetInnerHTML={{ __html: post.content }} />
+          <ReadToEnd />
         </article>
       </main>
       <Dock />

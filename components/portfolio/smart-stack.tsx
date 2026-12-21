@@ -1,14 +1,21 @@
 "use client";
 
-import { useEffect, useRef, useState, type KeyboardEvent } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { BrowserFrame } from "@/components/portfolio/browser-frame";
 import { StatusLabel } from "@/components/portfolio/status-label";
 import type { Project } from "@/components/portfolio/data";
+import { unlock } from "@/lib/client/achievements";
 
-export function SmartStack({ projects }: { projects: Project[] }) {
+export function SmartStack({ projects, style }: { projects: Project[]; style?: CSSProperties }) {
   const track = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
+  const seen = useRef(new Set<number>([0]));
+
+  useEffect(() => {
+    seen.current.add(active);
+    if (seen.current.size === projects.length) unlock("window-shopper");
+  }, [active, projects.length]);
 
   useEffect(() => {
     const el = track.current;
@@ -46,7 +53,7 @@ export function SmartStack({ projects }: { projects: Project[] }) {
   };
 
   return (
-    <section className="w w-l stack" aria-roledescription="carousel" aria-label="Open-source projects">
+    <section className="w stack" data-widget="stack" data-label="Projects" style={style} aria-roledescription="carousel" aria-label="Open-source projects">
       <div className="stack-layers" aria-hidden="true"><i /><i /></div>
       <div className="stack-track" ref={track} tabIndex={0} onKeyDown={onKey} aria-label="Swipe or use arrow keys to change project">
         {projects.map((project, index) => (
