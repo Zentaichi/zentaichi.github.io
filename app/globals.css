@@ -315,7 +315,9 @@
 .hero-role { margin-top: 18px; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
 .hero-summary { margin-top: 6px; max-width: 44ch; font-size: 17px; color: var(--ink-2); }
 
-.clock-time { display: flex; align-items: baseline; gap: 4px; margin-bottom: auto; font-size: 40px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+.clock { align-items: center; justify-content: center; gap: 10px; text-align: center; }
+.clock .w-caption { margin-top: 0; }
+.clock-time { display: flex; align-items: baseline; justify-content: center; gap: 4px; font-size: 40px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
 .clock-time small { font-size: 15px; font-weight: 700; letter-spacing: 0; color: var(--ink-2); }
 
 .live-dot { width: 12px; height: 12px; margin-bottom: auto; border-radius: 50%; background: var(--green); }
