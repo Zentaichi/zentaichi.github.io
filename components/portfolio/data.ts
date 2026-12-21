@@ -175,6 +175,14 @@ export const archive = [
   { title: "React Tic-Tac-Toe", href: "https://github.com/Zentaichi/tic-tac-toe" },
 ];
 
+export const offTheClock = [
+  { key: "playing", title: "Playing Deadlock" },
+  { key: "learning", title: "Learning", detail: "Python, Rust and mobile development" },
+  { key: "board", title: "Board games", detail: "Lately: Onitama" },
+  { key: "stories", title: "Choose-your-own-adventure stories" },
+  { key: "pets", title: "Dogs and cats" },
+];
+
 export const sections = [
   { id: "work", label: "Work" },
   { id: "experience", label: "Experience" },
