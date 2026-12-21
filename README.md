@@ -61,7 +61,7 @@ pnpm typecheck
    | `HMAC_SECRET` | Secret | a long random string (`openssl rand -base64 32`) |
    | `TURNSTILE_SECRET` | Secret | the Turnstile secret key |
    | `ADMIN_TOKEN` | Secret | another long random string, for moderation |
-   | `NEXT_PUBLIC_TURNSTILE_SITE_KEY` | Plain text (build variable) | the Turnstile site key |
+   The public Turnstile site key is **not** a dashboard variable: it lives in `wrangler.toml` under `[vars]` (and `[env.preview.vars]`) as `TURNSTILE_SITE_KEY`. Because `wrangler.toml` is the source of truth, plain-text variables in the dashboard are read-only and don't reach the build. The browser fetches the key from `GET /api/session` at runtime.
 5. **Build command:** use `pnpm build` instead of `npx next build`, so `next-sitemap` runs and the sitemap picks up the new pages.
 
 Pages finds `functions/` and `wrangler.toml` on its own. Once `wrangler.toml` is in the repo, the D1 bindings come from it, not from the dashboard.

@@ -1,7 +1,7 @@
 "use client";
 
 const KEY = "zt:session";
-const SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "";
+const BUILD_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "";
 
 type Turnstile = {
   render: (el: HTMLElement, options: Record<string, unknown>) => string;
@@ -46,8 +46,21 @@ function loadScript() {
 }
 
 /** Runs Turnstile in "interaction only" mode: most people never see it, and it only appears when Cloudflare needs a click. */
+/** Prefer the key baked in at build time; otherwise ask the server, which reads it at runtime. */
+async function siteKey() {
+  if (BUILD_SITE_KEY) return BUILD_SITE_KEY;
+  try {
+    const res = await fetch("/api/session");
+    const data = (await res.json()) as { siteKey?: string };
+    return data.siteKey ?? "";
+  } catch {
+    return "";
+  }
+}
+
 async function turnstileToken() {
-  if (!SITE_KEY) return "";
+  const key = await siteKey();
+  if (!key) return "";
   await loadScript();
   const host = document.createElement("div");
   host.className = "turnstile-host";
@@ -55,7 +68,7 @@ async function turnstileToken() {
   try {
     return await new Promise<string>((resolve, reject) => {
       const id = window.turnstile!.render(host, {
-        sitekey: SITE_KEY,
+        sitekey: key,
         appearance: "interaction-only",
         callback: (token: string) => {
           resolve(token);

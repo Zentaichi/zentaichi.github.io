@@ -3,6 +3,12 @@ import { clientIp, fail, json, readJson } from "../_shared/http";
 import { randomId } from "../_shared/crypto";
 import { issueSession, notConfigured, rateLimit, requestIpHash, secretOrNull, tooMany, verifyTurnstile } from "../_shared/guard";
 
+/** The public site key the browser needs to render Turnstile. Empty when the check is off. */
+export const onRequestGet: Handler = async ({ env }) => {
+  const siteKey = env.TURNSTILE_SECRET ? (env.TURNSTILE_SITE_KEY ?? env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "") : "";
+  return json({ siteKey, required: !!env.TURNSTILE_SECRET });
+};
+
 /** Trade a Turnstile token for a two-hour signed session used by every write endpoint. */
 export const onRequestPost: Handler = async ({ request, env }) => {
   const secret = secretOrNull(env);

@@ -10,6 +10,12 @@ database_name = "zentaichi"
 database_id = "5136cd72-c9f2-4b68-a3de-9b48e76d090b"
 migrations_dir = "migrations"
 
+# Public values only. The Turnstile site key is meant to be public (it ships in page JavaScript);
+# the browser reads it from GET /api/session at runtime, so it never depends on build-time variables.
+# Because this file is the source of truth, dashboard plain-text variables are read-only; set them here.
+[vars]
+TURNSTILE_SITE_KEY = "0x4AAAAAAG55s0oxptBFDDu4"
+
 # Preview deployments (any branch other than production) write to a separate database
 # so testing never touches the real leaderboard, guestbook or canvas.
 # Create with `npx wrangler d1 create zentaichi-preview`.
@@ -18,6 +24,9 @@ binding = "DB"
 database_name = "zentaichi-preview"
 database_id = "c3a20977-70c9-48e6-83eb-7a29c54d38c5"
 migrations_dir = "migrations"
+
+[env.preview.vars]
+TURNSTILE_SITE_KEY = "0x4AAAAAAG55s0oxptBFDDu4"
 
 # Secrets are not stored here. Set them in the Pages dashboard (Settings > Variables and Secrets)
 # for both Production and Preview, or locally in `.dev.vars`:
