@@ -898,6 +898,9 @@
 
 .grid-tools { display: flex; justify-content: flex-end; align-items: center; gap: 10px; min-height: 44px; margin-top: 16px; }
 .quiet-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   min-height: 40px;
   padding: 0 16px;
   border: 0;

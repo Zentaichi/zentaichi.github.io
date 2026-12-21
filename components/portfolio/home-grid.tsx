@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
-import { Move, RotateCcw } from "lucide-react";
+import { LayoutGrid, Move, RotateCcw } from "lucide-react";
 import { unlock } from "@/lib/client/achievements";
 
 const KEY = "zt:layout";
@@ -294,7 +294,7 @@ export function HomeGrid({ children }: { children: ReactNode }) {
           </>
         ) : (
           <button type="button" className="quiet-button" onClick={start}>
-            Edit home screen
+            <LayoutGrid size={15} strokeWidth={2.2} aria-hidden="true" /> Edit home screen
           </button>
         )}
         <p className="sr-only" aria-live="polite">{message}</p>
