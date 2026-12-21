@@ -20,7 +20,7 @@ A developer who ships real production tooling — a guided database-encryption C
 
 ## Operating Context
 
-A single-page home covering hero, experience, education, projects, writing, resume, and contact, plus a Markdown blog with post pages and a downloadable/previewable resume PDF. The site is a static export deployed to Cloudflare Pages at zentaichi.me. Light/dark themes follow system preference with a manual toggle. Existing keyboard-driven extras (terminal mockup, ⌘K palette) are not pinned to be kept.
+A single-page home covering hero, experience, education, projects, writing, resume, and contact, plus a Markdown blog with post pages and a downloadable/previewable resume PDF. The site is a static export deployed to Cloudflare Pages at zentaichi.me, with free-tier Pages Functions and D1 behind optional live features: achievements stats, a typing leaderboard, a shared pixel canvas, a guestbook and visit counters. The site must keep working when those are unavailable. Personal facts available for the site: plays Deadlock; is learning Python, Rust and mobile development; likes board games (lately Onitama), dogs and cats, and choose-your-own-adventure stories. Light/dark themes follow system preference with a manual toggle. Existing keyboard-driven extras (terminal mockup, ⌘K palette) are not pinned to be kept.
 
 ## Capabilities and Constraints
 

@@ -8,6 +8,8 @@ colors:
   amber-soft: "#fff1d9"
   green: "#1e9e4a"
   green-text: "#157a38"
+  slip: "#c8362b"
+  slip-soft: "#fbe3e0"
   ground: "#e9edf1"
   widget: "#fdfdfc"
   widget-2: "#f3f4f6"
@@ -28,6 +30,8 @@ colors:
   amber-soft-dark: "#3a2a10"
   green-dark: "#34c464"
   green-text-dark: "#5fd388"
+  slip-dark: "#ff7a6b"
+  slip-soft-dark: "#3d1c19"
   ground-dark: "#121418"
   widget-dark: "#1e2024"
   widget-2-dark: "#26292e"
@@ -131,7 +135,13 @@ rounded:
   dock: "26px"
   dock-item: "19px"
   control: "14px"
+  banner: "24px"
+  pet: "16px"
+  app-icon: "14px"
+  achievement-tile: "13px"
   tile: "12px"
+  swatch: "10px"
+  key: "9px"
   url-bar: "8px"
   day-chip: "7px"
   pill: "999px"
@@ -239,7 +249,8 @@ The system is quiet and physical. There is one typeface (Onest), heavy at 800 fo
 The build rejects the dark hero with glowing pills over a uniform card grid, and the bare text list. Glow, purple, and gradient text have no place here.
 
 **Key Characteristics:**
-- Widgets in four honest sizes (s, m, l, hero) on a 6-column grid that folds to 4 and then 2 columns.
+- Widgets at honest, uneven sizes on a 12-column grid (7/5, 5/7, 4/4/4, 3/2/7) that folds to 6 and then 2 columns. The arrangement is deliberately asymmetric, like a home screen someone actually set up, and visitors can rearrange it.
+- A personal layer next to the work: Off the clock, pets, the Play folder, live visitors, achievements and the newest guestbook note.
 - Continuous corners: 30px widgets (26px on mobile), 18px for anything nested inside one.
 - A soft two-layer contact shadow at rest and a deeper lift on hover; no glow.
 - Onest only, with 800-weight figures and titles and tabular numerals for numbers.
@@ -258,6 +269,11 @@ A cool, near-neutral home screen with one warm action colour and one live-status
 ### Secondary
 - **Live Green** (`green`, `green-dark`): the solid 12px dot on the ink "Open to work" widget. Nothing else.
 - **Live Green Text** (`green-text`, `green-text-dark`): the "Production" / "Active" status label, dot and word together.
+- The visitors widget's dot is also Live Green, because it reports people on the site right now. When the count is unavailable the dot turns Hair Strong.
+
+### Feedback
+- **Slip Red** (`slip`, `slip-dark`): a mistake. Mistyped characters in the typing test, form errors, invalid field borders, the destructive "Reset" in achievements. Never decoration, never a fill larger than a character.
+- **Slip Wash** (`slip-soft`, `slip-soft-dark`): the background behind a mistyped character, and the hot end of the missed-keys heatmap (mixed into Inset Grey up to 55%).
 
 ### Neutral
 - **Wallpaper Ground** (`ground`, `ground-dark`): the page colour under the wallpaper and the fallback while it loads.
@@ -277,6 +293,8 @@ The wallpaper is an asset, not a token you paint with: `public/wallpaper-light.s
 **The Action Amber Rule.** An amber fill means "press this": the primary button, the dock's Email, the resume tile. The Z mark's face and the interaction affordances (focus ring, selection, caret, link-underline hover) are the only other amber. If a surface is amber and isn't tappable or the mark, it's wrong.
 
 **The Live Green Rule.** Green means something is live right now: open to work, in production, active. It appears as a plain dot, sometimes with a word. It is never a button, a background, or decoration.
+
+**The Slip Rule.** Red means you made a mistake that you can fix. It is never used to decorate, warn about a feature, or mark anything that isn't the visitor's own input.
 
 **The Two-Mode Rule.** Every colour is written twice, once in `:root` and once in `.dark`. A new colour without a dark value isn't finished.
 
@@ -310,21 +328,24 @@ The wallpaper is an asset, not a token you paint with: `public/wallpaper-light.s
 
 ## Layout
 
-The home screen is a 6-column grid (`repeat(6, minmax(0, 1fr))`) with 164px auto rows, a 20px gap, and `row dense` flow, inside a 1240px max-width screen with `clamp(16px, 4vw, 48px)` gutters and 140px of bottom padding so the dock never covers content.
+The home screen is a 12-column grid (`repeat(12, minmax(0, 1fr))`) with 164px auto rows, a 20px gap, and `row dense` flow, inside a 1240px max-width screen with `clamp(16px, 4vw, 48px)` gutters and 140px of bottom padding so the dock never covers content. Each widget declares its span inline with custom properties: `--c` (desktop columns), `--r` (rows), `--ct` (tablet columns, out of 6) and `--cm` (phone columns, out of 2). The `span()` helper in `components/portfolio/home-screen.tsx` writes them.
 
-Widget sizes:
-- **Small (s):** 1 column by 1 row; content bottom-aligned, figure or tile on top.
-- **Medium (m):** 2 columns by 1 row.
-- **Large (l):** 3 columns by 2 rows (the Smart Stack).
-- **Hero:** 3 columns by 2 rows, content bottom-aligned, 30px 32px padding.
+Default arrangement (desktop):
+- Rows 1–2: name (7×2) | clock (2) and ink availability (3), then the current role (5).
+- Rows 3–4: production systems (5), then the export metric (3) and pets (2) | the Smart Stack (7×2), so the weight flips to the right.
+- Rows 5–6: Off the clock (4×2) | the Play folder (4×2) | latest note (4), then visitors (2) and achievements (2).
+- Row 7: honors (3) | resume (2) | the newest guestbook note (7).
+- Two widgets sit slightly off true: pets at −1.6° and the guestbook note at 0.7°. No others.
 
 Breakpoints:
-- **≤1080px:** 4 columns, rows grow to fit (`minmax(164px, auto)`); hero and large take the full 4 columns and the hero drops its 2-row span.
-- **≤760px:** 2 columns, `minmax(150px, auto)` rows, gap 14px, widget radius 26px, widget padding 18px. Hero, medium and large all span 2. The site nav hides and the dock stretches edge to edge with stacked icon-over-label items. Stack cards put the screenshot above the copy.
+- **≤1080px:** 6 columns, rows grow to fit (`minmax(164px, auto)`), spans come from `--ct`.
+- **≤760px:** 2 columns, `minmax(150px, auto)` rows, every widget one row tall, gap 14px, widget radius 26px, widget padding 18px. Spans come from `--cm`. The site nav hides and the dock stretches edge to edge with stacked icon-over-label items. Stack cards put the screenshot above the copy.
 
-Below the home grid, sections start `clamp(72px, 9vw, 112px)` apart and use a second 6-column grid (`grid-6`) for project, client and post widgets (flagship and lead client full width, others halves or thirds), folding to one column at 760px.
+Below the home grid, sections start `clamp(72px, 9vw, 112px)` apart and sit on their own 12-column grid: the title (and lede) hang in a 3-column left **rail** and the content fills columns 4–12. Inside the content, a 9-column grid keeps the asymmetry: the flagship project runs full width, then the other two split 5/4 with the second dropped 72px; the lead client is full width with the rest in thirds; skills 5 to education 4; two posts split 5fr/4fr with the second dropped 40px. Contact skips the rail and is pushed two columns in from the left. At ≤1080px the rail stacks above the content; at ≤760px everything is one column with no drops.
 
-On load each home widget "unlocks": it fades up from 0.35 opacity and 1.035 scale over 0.9s with the settle easing, staggered 45ms per widget.
+Play pages (`/play/*`, `/guestbook/`, `/achievements/`) use the same 12-column split: the main surface spans 7–8 columns and the side panel takes the rest, dropped 40–72px so the two never line up.
+
+On load each home widget "unlocks": it fades up from 0.35 opacity and 1.035 scale over 0.9s with the settle easing, staggered 40ms per widget.
 
 ## Elevation & Depth
 
@@ -338,7 +359,9 @@ Depth comes from one soft contact shadow plus tonal steps: the wallpaper sits fu
 - **Spring** (`cubic-bezier(0.3, 1.25, 0.5, 1)`, 0.4 to 0.45s): physical responses: press, hover lift, corner arrow nudge, page-dot stretch, Z mouth.
 - **Settle** (`cubic-bezier(0.22, 1, 0.36, 1)`, 0.25 to 0.9s): arrivals and colour changes: the grid unlock, dock rise, nav hover, eye tracking.
 - **Press:** link widgets scale to 0.975, buttons to 0.95 to 0.96, dock items and the theme button to 0.92, with a short 0.15 to 0.18s duration.
-- Reduced motion cuts every animation and transition to near zero and stops the blink.
+- **Jiggle:** in edit mode every widget rocks ±0.45° with alternating durations (0.28 to 0.36s) so they never move in sync. A dragged widget stops, scales to 1.03 and takes the Lift shadow; the drop target shows a 2.5px dashed Ink Three outline. Widgets glide to new slots with a FLIP animation on the settle easing.
+- **Banner:** achievement banners drop in from the top with the spring (0.6s) and leave upward with settle (0.38s).
+- Reduced motion cuts every animation and transition to near zero and stops the blink. Edit mode then shows a dashed hairline outline instead of the jiggle.
 
 ### Named Rules
 **The Contact Shadow Rule.** Widgets cast a soft two-layer contact shadow, never a glow, a coloured shadow, or a hard offset. Hover means lift (deeper shadow, up 2px), not light.
@@ -402,6 +425,28 @@ The character mark: an amber rounded square with two Amber Ink oval eyes and a Z
 - **Sleep:** from 11pm to 6am Manila time both eyes close and a small "z" floats up and fades every 2.8s.
 - Hovering the brand or the Contact widget gently grows the mouth. Sizes in use: 36 (header), 88 (404), 112 (contact).
 
+### Edit Mode (rearranging the home screen)
+The iOS "jiggle" mode. Enter by long-pressing any widget for 560ms or pressing the quiet "Edit home screen" pill under the grid. Each widget gets a 36px round Ink handle at its top-left corner with a move icon: drag it onto another widget to insert it there, or focus it and use the arrow keys (Home and End jump to the ends). Links stop navigating while editing. "Done" (amber, the action) or Escape exits; "Reset layout" restores the default order. The order is stored in this browser only (`zt:layout`). Every change is announced through a polite live region.
+
+### Achievement Banner
+A notification banner: a 24px-radius Widget surface with the Lift shadow, a 44px Ink tile with the achievement's icon, the title (16px 700) and description (14px Ink Two), and the running count (13px 700, tabular) on the right. One shows at a time, for 4.2s, and hovering keeps it up. It links to `/achievements/` and is announced politely.
+
+### Play Folder
+A 4×2 widget that behaves like a home-screen folder: a widget heading ("Play") with an "All toys" text link, then a 2×2 grid of app tiles (Inset Grey, 18px radius), each holding a 46px Ink app icon and a 14px 600 label.
+
+### Personal Widgets
+- **Off the clock:** a widget heading and five rows, each a 32px tile icon, a 700 title and an optional 13px Ink Two detail. Only facts Ernest has stated.
+- **Pets:** two Inset Grey buttons (dog and cat). A press wiggles the animal, sends a small Ink heart up, and adds to a site-wide tally that is batched every 4.5s.
+- **Visitors:** a Live Green dot, the number online as a Figure with "here now", and total visits as the caption.
+- **Achievements:** a tile, "N of 23", and "Achievements found".
+- **Guestbook note:** the newest note in 21px 700 quotes (two lines max) with the signer below. When there are no notes it invites the visitor to sign.
+
+### Toys
+- **Typing test:** a segmented control for 15/30/60s (the selected segment is a Widget chip with the Rest shadow), live seconds/WPM/accuracy figures, then three visible lines of 24px Onest 500 text. Untyped characters are Ink Three, correct ones Ink, and mistakes Slip Red on Slip Wash. The caret is a 2.5px amber bar that blinks only while idle. Results show three Figures, a staggered missed-keys keyboard and the score form; the leaderboard sits in a side widget.
+- **Pixel canvas:** a 64×64 board drawn pixelated inside an 18px-radius frame with a paper-white ground in both themes, plus a crisp two-ring cursor. The side widget shows the coordinates as a Figure, an 8×2 grid of 10px-radius swatches (the selected one gets a 2.5px Ink outline), and a 6px drying bar.
+- **The 2 a.m. Deploy:** a story widget with an 800 step heading, 20px story text, and full-width Inset Grey choice buttons that nudge right on hover. Endings found are tracked in a side widget.
+- **Guestbook:** the form widget sticks in 5 columns and the notes run in 7 beside it. Every other note is indented 48px so the feed reads hand-pinned rather than tabled.
+
 ## Do's and Don'ts
 
 ### Do:
@@ -423,3 +468,6 @@ The character mark: an amber rounded square with two Amber Ink oval eyes and a Z
 - **Don't** use placeholder or fabricated imagery in a browser frame.
 - **Don't** let the Smart Stack or any widget take over vertical page scroll.
 - **Don't** add a second typeface for headings.
+- **Don't** tilt more than two widgets, or tilt anything past 2°.
+- **Don't** use Slip Red for anything except the visitor's own mistakes.
+- **Don't** invent personal facts for Off the clock, the typing passages or anywhere else. A toy may be fiction only when it says so.
