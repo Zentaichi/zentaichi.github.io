@@ -3,7 +3,7 @@ import { cleanText, fail, json, readJson } from "../../_shared/http";
 import { verify } from "../../_shared/crypto";
 import { cached, purge } from "../../_shared/cache";
 import { notConfigured, rateLimit, requestIpHash, requireSession, secretOrNull, tooMany } from "../../_shared/guard";
-import { computeWpm, isMode, MAX_WPM } from "../../../lib/shared/typing";
+import { computeWpm, isMode, MAX_WPM, VARIANT_RE } from "../../../lib/shared/typing";
 import { containsBlockedWord, containsLink } from "../../../lib/shared/filter";
 import type { Challenge } from "./challenge";
 
@@ -13,17 +13,17 @@ function boardQuery(db: D1Database, mode: number) {
   // SQLite returns the row that holds MAX(wpm) for the bare columns, so each name shows its best run.
   return db
     .prepare(
-      `SELECT name, MAX(wpm) AS wpm, accuracy, created_at AS at
+      `SELECT name, MAX(wpm) AS wpm, accuracy, variant, created_at AS at
        FROM typing_scores WHERE mode = ? GROUP BY name ORDER BY wpm DESC, at ASC LIMIT 10`
     )
     .bind(mode)
-    .all<{ name: string; wpm: number; accuracy: number; at: number }>();
+    .all<{ name: string; wpm: number; accuracy: number; variant: string; at: number }>();
 }
 
 export const onRequestGet: Handler = (context) =>
   cached(context.request, context, 30, async () => {
     const mode = Number(new URL(context.request.url).searchParams.get("mode"));
-    if (!isMode(mode)) return fail(400, "Pick a 15, 30 or 60 second test.");
+    if (!isMode(mode)) return fail(400, "Pick a 15, 30, 60 or 120 second test.");
     const rows = await boardQuery(context.env.DB, mode);
     return json({ mode, scores: rows.results });
   });
@@ -41,6 +41,7 @@ export const onRequestPost: Handler = async (context) => {
     accuracy?: number;
     correct?: number;
     typed?: number;
+    variant?: string;
   }>(request);
   if (!body) return fail(400, "That request didn’t look right.");
 
@@ -64,6 +65,9 @@ export const onRequestPost: Handler = async (context) => {
   if (wpm > MAX_WPM) return fail(400, "That’s faster than any human on record. Scores above 250 WPM aren’t accepted.");
   if (wpm < 10 || accuracy < 75) return fail(400, "Scores need at least 10 WPM and 75% accuracy to make the board.");
 
+  const variant = typeof body.variant === "string" && VARIANT_RE.test(body.variant) ? body.variant : null;
+  if (!variant) return fail(400, "That run’s settings weren’t recognised.");
+
   const name = cleanText(body.name, 16);
   if (!NAME_RE.test(name)) return fail(400, "Names are 2 to 16 letters, numbers, spaces, dots, dashes or underscores.");
   if (containsBlockedWord(name) || containsLink(name)) return fail(400, "Pick a different name.");
@@ -73,8 +77,8 @@ export const onRequestPost: Handler = async (context) => {
   if (wait) return tooMany(wait, "That’s a lot of runs. Take a breather and submit again later.");
 
   const inserted = await env.DB
-    .prepare("INSERT OR IGNORE INTO typing_scores (nonce, name, mode, wpm, accuracy, ip_hash, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)")
-    .bind(challenge.n, name, mode, Math.round(wpm * 10) / 10, Math.round(accuracy * 10) / 10, ih, Date.now())
+    .prepare("INSERT OR IGNORE INTO typing_scores (nonce, name, mode, wpm, accuracy, variant, ip_hash, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
+    .bind(challenge.n, name, mode, Math.round(wpm * 10) / 10, Math.round(accuracy * 10) / 10, variant, ih, Date.now())
     .run();
   if (!inserted.meta.changes) return fail(409, "That run was already submitted.");
 

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function TypingPage() {
   return (
-    <PlayShell title="Typing test" lede="Every passage comes from my own project write-ups and notes, so you may learn something about my work while you type.">
+    <PlayShell title="Typing test" lede="Type over my own project write-ups and notes, or plain common words. Pick a time or a word count, and turn punctuation and numbers on or off.">
       <TypingTest />
     </PlayShell>
   );

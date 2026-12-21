@@ -1,10 +1,25 @@
 // Shared between the browser and Pages Functions.
 
-export const TYPING_MODES = [15, 30, 60] as const;
+/** Timed modes. These are the only runs that can go on the leaderboard. */
+export const TYPING_MODES = [15, 30, 60, 120] as const;
 export type TypingMode = (typeof TYPING_MODES)[number];
+
+/** Word-count modes: practice only, with personal bests kept in the browser. */
+export const WORD_COUNTS = [10, 25, 50, 100] as const;
+export type WordCount = (typeof WORD_COUNTS)[number];
+
+export const TYPING_SOURCES = ["work", "notes", "common"] as const;
+export type TypingSource = (typeof TYPING_SOURCES)[number];
 
 /** Anything above this is treated as a bot or a paste. */
 export const MAX_WPM = 250;
+
+/** "work", "notes+p", "common+p+n" … describes what a leaderboard run was typed with. */
+export const VARIANT_RE = /^(work|notes|common)(\+p)?(\+n)?$/;
+
+export function variantOf(source: TypingSource, punctuation: boolean, numbers: boolean) {
+  return `${source}${punctuation ? "+p" : ""}${numbers ? "+n" : ""}`;
+}
 
 /** Standard WPM: five characters per word, counting only correctly typed characters. */
 export function computeWpm(correctChars: number, seconds: number) {
