@@ -70,7 +70,7 @@ const offIcons: Record<string, ReactNode> = {
 const toys = [
   { href: "/play/typing/", label: "Typing test", icon: <Keyboard size={22} strokeWidth={2} /> },
   { href: "/play/canvas/", label: "Pixel canvas", icon: <Brush size={22} strokeWidth={2} /> },
-  { href: "/play/adventure/", label: "2 a.m. Deploy", icon: <ScrollText size={22} strokeWidth={2} /> },
+  { href: "/play/stories/", label: "Stories", icon: <ScrollText size={22} strokeWidth={2} /> },
   { href: "/guestbook/", label: "Guestbook", icon: <PenLine size={22} strokeWidth={2} /> },
 ];
 

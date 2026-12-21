@@ -5,7 +5,7 @@ import { PlayShell } from "@/components/play/play-shell";
 
 export const metadata: Metadata = {
   title: "Play",
-  description: "Small toys on Ernest Endrino’s site: a typing test, a shared pixel canvas, a choose-your-own-adventure, a guestbook and achievements.",
+  description: "Small toys on Ernest Endrino’s site: a typing test, a shared pixel canvas, choose-your-own-adventure stories, a guestbook and achievements.",
   alternates: { canonical: "/play/" },
 };
 
@@ -13,7 +13,7 @@ const toys = [
   {
     href: "/play/typing/",
     title: "Typing test",
-    body: "15, 30 or 60 seconds of text pulled from my own projects and notes, with a leaderboard.",
+    body: "Timed or word-count runs over my own projects, notes or common words, with punctuation and numbers optional. Timed runs go on a leaderboard.",
     icon: Keyboard,
     size: "big",
   },
@@ -25,9 +25,9 @@ const toys = [
     size: "big",
   },
   {
-    href: "/play/adventure/",
-    title: "The 2 a.m. Deploy",
-    body: "A tiny choose-your-own-adventure about a production alert. Three endings.",
+    href: "/play/stories/",
+    title: "Stories",
+    body: "Small choose-your-own-adventure stories, read like visual novels. Every one has a few endings.",
     icon: ScrollText,
     size: "small",
   },

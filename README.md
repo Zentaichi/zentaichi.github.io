@@ -7,9 +7,9 @@ Personal portfolio for Ernest Endrino ("Zentaichi"), laid out as a phone home sc
 - Widget home screen on a 12-column asymmetric grid (`DESIGN.md`), with an iOS-style edit mode: long-press or "Edit home screen", then drag or use the arrow keys to rearrange. The layout is saved per browser.
 - Smart Stack of open-source projects, live Quezon City clock, personal "Off the clock" widget, pettable dog and cat.
 - **Achievements:** 23 of them, unlocked by interacting with the site. They're stored in `localStorage`; anonymous totals on the server power "found by N% of visitors".
-- **Typing test** (`/play/typing/`) with passages drawn from real project write-ups and notes, plus a server-verified leaderboard.
+- **Typing test** (`/play/typing/`): timed (15/30/60/120 s) or word-count (10/25/50/100) runs over my project write-ups, my notes or common words, with punctuation and numbers toggles. Timed runs go on a server-verified leaderboard; every setting keeps a personal best in the browser. Apply `migrations/0002_typing_variant.sql` (`pnpm db:migrate:local` / `:remote`) before deploying.
 - **Shared pixel canvas** (`/play/canvas/`): 64 × 64, one pixel every 15 seconds per visitor.
-- **The 2 a.m. Deploy** (`/play/adventure/`): a short choose-your-own-adventure with three endings.
+- **Stories** (`/play/stories/`): choose-your-own-adventure stories played like visual novels, with text effects, a story map and a log. Each story is a Markdown file in `content/stories/`; see [`content/stories/README.md`](content/stories/README.md) for the format.
 - **Guestbook** (`/guestbook/`): notes publish immediately, behind a word filter and rate limits.
 - Live counters: unique daily visits, per-post views and "here now".
 - Markdown blog, downloadable resume PDF, light/dark themes, Balatro WebGL backdrop.
