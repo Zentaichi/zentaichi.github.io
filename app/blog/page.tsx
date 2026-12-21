@@ -55,7 +55,7 @@ export default function BlogPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogJsonLd) }}
       />
       <SiteHeader />
-      <main id="main-content">
+      <main id="main-content" tabIndex={-1}>
         <Link href="/" className="back-link">
           <ArrowLeft size={16} strokeWidth={2.2} aria-hidden="true" /> Home
         </Link>

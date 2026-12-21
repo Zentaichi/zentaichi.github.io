@@ -13,7 +13,7 @@ export default function NotFound() {
     <div className="screen">
       <SiteHeader />
       <UnlockOnMount id="lost" />
-      <main id="main-content">
+      <main id="main-content" tabIndex={-1}>
         <div className="w notfound">
           <BrandLogo size={88} />
           <h1 className="blog-title">Page not found</h1>

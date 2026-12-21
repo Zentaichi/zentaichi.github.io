@@ -10,7 +10,7 @@ export function BlogPostContent({ post }: { post: BlogPost }) {
   return (
     <div className="screen">
       <SiteHeader />
-      <main id="main-content">
+      <main id="main-content" tabIndex={-1}>
         <article className="w post-sheet">
           <Link href="/blog" className="back-link">
             <ArrowLeft size={16} strokeWidth={2.2} aria-hidden="true" /> All notes

@@ -21,7 +21,7 @@ colors:
   inverse: "#17181b"
   inverse-ink: "#f6f6f4"
   inverse-ink-2: "#b9bcc2"
-  dock-glass: "rgba(253, 253, 252, 0.78)"
+  dock-glass: "rgba(253, 253, 252, 0.9)"
   wallpaper-slate: "#c3d3e4"
   wallpaper-sand: "#e6d2b4"
   wallpaper-mist: "#cbd9e6"
@@ -43,7 +43,7 @@ colors:
   inverse-dark: "#f2f2f0"
   inverse-ink-dark: "#17181b"
   inverse-ink-2-dark: "#565a62"
-  dock-glass-dark: "rgba(30, 32, 36, 0.8)"
+  dock-glass-dark: "rgba(30, 32, 36, 0.9)"
   wallpaper-slate-dark: "#1f2d3d"
   wallpaper-sand-dark: "#2e2519"
   wallpaper-mist-dark: "#1d2735"
@@ -384,6 +384,9 @@ The unit of the system: one fact, one surface.
 - **Internal Padding:** 22px (18px mobile); hero 30px 32px.
 - **Anatomy:** an optional 40px icon tile or figure at the top, then a Title line, then a Caption. Small widgets push content to the bottom edge.
 
+### Clock Widget
+A small widget with everything centred: the PHT time as a Figure with its AM/PM unit on the baseline, then "Quezon City" and "PHT · UTC+8" as a centred caption.
+
 ### Ink Widget
 The one inverted widget, kept for the strongest status ("Open to work"). Inverse background and text, a 12px Live Green dot at the top. Use at most one per screen.
 
@@ -415,7 +418,7 @@ Ink, 15px 600, a 1.5px Hair Strong underline 4px below the text, turning amber o
 
 ### Navigation
 - **Top bar:** the Z mark (36px) plus "Zentaichi" (17px 700) on the left; pill section links (15px 500, Ink Two, Widget fill and Ink on hover) on the right; then the theme button. Section links hide under 760px.
-- **Dock:** fixed, centred, 16px from the bottom (respecting the safe area). Dock Glass with an 18px blur, a Hairline border, the Lift shadow, 26px radius, 7px padding, 6px gaps. Items are 46px tall with 19px radius, a 18px icon and a 15px 600 label; hover uses Inset Grey, press scales to 0.92. "Email me" is the amber primary item. It rises in 0.8s after a 0.35s delay. Under 760px it spans the width, with icon-over-label items 54px tall at 12px.
+- **Dock:** a phone dock, not a pill navbar. Fixed and centred 14px from the bottom (respecting the safe area) on a Dock Glass shelf (90% opaque, 18px blur, Hairline border, Lift shadow, 28px radius). It holds four apps, each a 50px squircle (15px radius, Rest shadow) with its name in 11px 600 Ink Two underneath: **Email me** (amber, the action, carrying a 14px Live Green "open to work" badge ringed in Widget), **LinkedIn** and **GitHub** (Ink tiles), and **Resume** (a Widget-paper tile with a folded top-right corner). Under a fine pointer the hovered app magnifies to 1.3× and rises 9px while its neighbours go to 1.12×, all on the spring, as on a desktop dock. Once the page has scrolled past 80% of the viewport, a hairline divider and a **Back to top** app (Inset Grey tile, up arrow) slide in at the end; it scrolls smoothly to the top (instantly with reduced motion) and moves focus to the main content. The dock rises in 0.8s after a 0.35s delay. Under 760px it spans the width with 46px tiles and 10.5px names, and nothing magnifies.
 
 ### Z Mark
 The character mark: an amber rounded square with two Amber Ink oval eyes and a Z drawn as the mouth. It has moods:
@@ -426,7 +429,7 @@ The character mark: an amber rounded square with two Amber Ink oval eyes and a Z
 - Hovering the brand or the Contact widget gently grows the mouth. Sizes in use: 36 (header), 88 (404), 112 (contact).
 
 ### Edit Mode (rearranging the home screen)
-The iOS "jiggle" mode. Enter by long-pressing any widget for 560ms or pressing the quiet "Edit home screen" pill under the grid. Each widget gets a 36px round Ink handle at its top-left corner with a move icon: drag it onto another widget to insert it there, or focus it and use the arrow keys (Home and End jump to the ends). Links stop navigating while editing. "Done" (amber, the action) or Escape exits; "Reset layout" restores the default order. The order is stored in this browser only (`zt:layout`). Every change is announced through a polite live region.
+The iOS "jiggle" mode. Enter by long-pressing any widget for 560ms or pressing the quiet "Edit home screen" pill (with a grid icon) under the grid. Each widget gets a 36px round Ink handle at its top-left corner with a move icon: drag it onto another widget to insert it there, or focus it and use the arrow keys (Home and End jump to the ends). Links stop navigating while editing. "Done" (amber, the action) or Escape exits; "Reset layout" restores the default order. The order is stored in this browser only (`zt:layout`). Every change is announced through a polite live region.
 
 ### Achievement Banner
 A notification banner: a 24px-radius Widget surface with the Lift shadow, a 44px Ink tile with the achievement's icon, the title (16px 700) and description (14px Ink Two), and the running count (13px 700, tabular) on the right. One shows at a time, for 4.2s, and hovering keeps it up. It links to `/achievements/` and is announced politely.

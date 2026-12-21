@@ -18,7 +18,7 @@ export function PlayShell({
   return (
     <div className="screen">
       <SiteHeader />
-      <main id="main-content" className="play-main">
+      <main id="main-content" tabIndex={-1} className="play-main">
         <div className="play-head">
           <Link href={back.href} className="back-link">
             <ArrowLeft size={16} strokeWidth={2.2} aria-hidden="true" /> {back.label}

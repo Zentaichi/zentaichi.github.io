@@ -82,7 +82,7 @@ export function HomeScreen({ posts }: { posts: BlogPostMeta[] }) {
     <div className="screen">
       <SiteHeader home />
 
-      <main id="main-content">
+      <main id="main-content" tabIndex={-1}>
         <HomeGrid>
           <section className="w w-hero" data-widget="hero" data-label="Name" style={span(7, 2, 6, 2, 0)}>
             <h1>
